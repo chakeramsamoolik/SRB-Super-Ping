@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">ШИФРОВАННЫЙ DNS • АВТО-ПИНГ 3М • ЗАЩИТА ОТ ТРЕКЕРОВ/РЕКЛАМЫ/ФИШИНГА</string>
+    <string name="btn_start_tunnel">ЗАПУСТИТЬ\nDNS-ТУННЕЛЬ</string>
+    <string name="btn_stop_tunnel">ОСТАНОВИТЬ\nDNS-ТУННЕЛЬ</string>
+
+    <string name="label_connection_status">Статус подключения:</string>
+    <string name="status_disconnected">Готов к подключению (ОТКЛЮЧЕНО)</string>
+    <string name="status_connected">Подключено и защищено (АКТИВНО)</string>
+    <string name="status_vpn_denied">Разрешение VPN отклонено</string>
+
+    <string name="label_ping_live">ПИНГ (PING)</string>
+    <string name="label_jitter_live">ДЖИТТЕР (JITTER)</string>
+    <string name="ping_placeholder">-- ms</string>
+    <string name="jitter_placeholder">-- ms</string>
+    <string name="ping_ms_format">%1$d ms</string>
+    <string name="jitter_ms_format">%1$d ms</string>
+
+    <string name="auto_dns_status_idle">Автовыбор DNS (каждые 3 мин): Ожидание</string>
+    <string name="auto_dns_scanning">Поиск шифрованного DNS с минимальным пингом…</string>
+    <string name="auto_dns_status_active">Лучший DNS: %1$s (%2$d ms) • След. скан 3м: %3$s</string>
+    <string name="auto_dns_status_ready_result">Найден быстрый DNS: %1$s (%2$d ms)</string>
+    <string name="auto_dns_scan_failed">Сейчас не удаётся проверить DNS-серверы</string>
+    <string name="btn_scan_best_dns">Найти лучший DNS</string>
+
+    <string name="label_download_rx">▲ Загрузка (RX)</string>
+    <string name="label_upload_tx">▼ Отдача (TX)</string>
+    <string name="stats_zero">0.00 KB (0 KB/s)</string>
+    <string name="stats_format">%1$s (%2$s/s)</string>
+
+    <string name="label_locked_dns">Зафиксированные DNS-серверы:</string>
+
+    <string name="tech_specs_idle">Авто-DNS (3м): ВКЛ | Экономия батареи и нагрева: ВКЛ\nАнти-трекинг, анти-реклама и анти-фишинг: ВКЛ</string>
+    <string name="tech_specs_active">Режим: %1$s | Маршрут: %2$s (%3$d)\nUDP: %4$d | Спуф: %5$d | Блокировок щита: %6$d</string>
+
+    <string name="label_always_on_title">Постоянный VPN</string>
+    <string name="label_always_on_subtitle">Автоподключение после перезагрузки и системная блокировка</string>
+    <string name="toast_always_on_enabled">Включено: автозапуск и системная блокировка VPN доступны</string>
+    <string name="btn_system_vpn_settings">Открыть настройки постоянного VPN Android</string>
+
+    <string name="label_language_title">Язык приложения</string>
+    <string name="btn_change_language">Изменить</string>
+    <string name="dialog_choose_language_title">Выберите язык</string>
+    <string name="dialog_cancel">Отмена</string>
+
+    <string name="notif_channel_name">Активный туннель SRB Super Ping</string>
+    <string name="notif_channel_desc">Пинг, джиттер, автопоиск лучшего DNS каждые 3 минуты и счётчики защиты</string>
+    <string name="notif_title">SRB Super Ping • Подключено (DNS защищён)</string>
+    <string name="notif_summary">Пинг: %1$s • Джиттер: %2$s | ▲ %3$s ▼ %4$s • %5$s</string>
+    <string name="notif_expanded">Статус: Подключено и активно • %1$s\nПинг: %2$s • Джиттер: %3$s\nЗагрузка: %4$s (%5$s) • Отдача: %6$s (%7$s)\nАктивный DNS: %8$s\nТрекеры: %9$d • Реклама: %10$d • Фишинг: %11$d • Спуф: %12$d</string>
+    <string name="notif_action_disconnect">Отключить</string>
+
+    <string name="mode_smart_dns_ai">Умный шифрованный DNS (Авто 3м)</string>
+    <string name="mode_route_hunt">Поиск открытого маршрута DNS</string>
+    <string name="mode_relay_ready">DNS-реле готово (%1$d путей)</string>
+    <string name="mode_clean_dns_path">Чистый путь DNS (%1$s)</string>
+    <string name="mode_rescanning">Повторная проверка DNS-серверов…</string>
+    <string name="mode_tcp_fallback">Активен резерв TCP</string>
+    <string name="route_scanning">Поиск лучшего DNS…</string>
+    <string name="mode_doh_encrypted">Шифрованный DoH (%1$s)</string>
+
+    <string name="encrypted_stats_idle">Шифрованный DNS DoH: Готов | Защита IPv6: ВКЛ | Кэш RAM без логов</string>
+    <string name="encrypted_stats_active">DoH: %1$d (Кэш RAM: %2$d) | Anti-DPI: %3$d • Прокси: %4$s</string>
+    <string name="label_anti_dpi_title">Anti-DPI TLS-прокси (Без сервера)</string>
+    <string name="label_anti_dpi_subtitle">Разделяет пакеты TLS ClientHello через DoH на 127.0.0.1:8089 (HTTP/SOCKS5)</string>
+    <string name="btn_copy_proxy">Копировать прокси</string>
+    <string name="toast_proxy_copied">Локальный Anti-DPI прокси скопирован: %1$s</string>
+    <string name="btn_test_bypass">Тест DoH и обхода</string>
+    <string name="bypass_test_running">Проверка шифрованных маршрутов DoH и фрагментации TLS…</string>
+    <string name="bypass_test_success">Обход активен: %1$s (%2$d ms) • Фрагментация TLS OK (%3$d ms)</string>
+    <string name="bypass_test_failed">Ошибка теста обхода: %1$s</string>
+    <string name="bypass_test_error_generic">Ошибка подключения</string>
+
+    <string name="btn_privacy_charter">Хартия приватности без логов и свободы</string>
+    <string name="privacy_charter_title">Хартия приватности без логов и свободы</string>
+    <string name="privacy_charter_body">• 100% локально и без журналов: Фильтрация DNS, выбор лучшего пинга и щиты работают локально без сохранения истории.\n\n• Без аккаунтов, рекламы и трекеров: Без входа, облачной телеметрии, рекламных SDK и открытого трафика.\n\n• Экономия батареи и охлаждение: Периодические проверки приостанавливаются при выключенном экране, а кэш RAM очищается при отключении.\n\n• DoH/DoT и защита IPv6: Шифрованные запросы с блокировкой утечек IPv6.\n\n• Фрагментация Anti-DPI: Локальный прокси 127.0.0.1:8089 разделяет TLS-рукопожатия без сторонних серверов.</string>
+
+    <string name="shield_panel_title">Автоматические щиты защиты</string>
+    <string name="shield_badge_active">АВТО АКТИВНО</string>
+    <string name="shield_badge_paused">ПАУЗА</string>
+    <string name="shield_counters_idle">Трекеры: 0 • Реклама: 0 • Фишинг: 0 • Спуф: 0</string>
+    <string name="shield_counters_active">Трекеры: %1$d • Реклама: %2$d • Фишинг: %3$d • Спуф: %4$d</string>
+    <string name="label_anti_tracking_title">Усиленный анти-трекинг</string>
+    <string name="label_anti_tracking_subtitle">Автоматически блокирует аналитику, телеметрию, фингерпринтинг и трекеры</string>
+    <string name="label_ad_block_title">Автоблокировка рекламы</string>
+    <string name="label_ad_block_subtitle">Блокирует рекламные сети, всплывающие окна и рекламные домены</string>
+    <string name="label_anti_phishing_title">Автозащита от фишинга и вредоносов</string>
+    <string name="label_anti_phishing_subtitle">Блокирует мошенников, криптомайнинг и поддельные фишинговые сайты</string>
+
+    <string name="btn_about_app">О приложении SRB Super Ping</string>
+    <string name="about_dialog_title">О приложении SRB Super Ping</string>
+    <string name="about_dialog_body">SRB Super Ping (v%1$s)\nРазработчик: Sohrab Ansari\nInstagram: X3yay\n\nБезопасность и приватность:\n• 100%% локально и без логов: Фильтрация DNS, выбор лучшего пинга и щиты работают локально без сохранения истории.\n• Без аккаунтов, рекламы и трекеров: Никакого входа, облачной телеметрии и рекламных SDK.\n• Шифрованный DNS и защита IPv6: DoH/DoT со строгой проверкой TLS/SNI и блокировкой утечек IPv6 и спуфинга.\n\nВозможности:\n• Автопоиск лучшего DNS каждые 3 минуты с Пингом и Джиттером в реальном времени\n• Бессерверный Anti-DPI TLS-прокси (127.0.0.1:8089 HTTP/SOCKS5)\n• Автоматические щиты анти-трекинга, блокировки рекламы и анти-фишинга\n• Экономия заряда, защита от нагрева, постоянный VPN и 15 языков</string>
+</resources>

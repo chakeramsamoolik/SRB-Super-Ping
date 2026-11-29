@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">加密 DNS • 每3分钟自动优选延迟 • 追踪/广告/钓鱼防护</string>
+    <string name="btn_start_tunnel">启动 DNS\n隧道</string>
+    <string name="btn_stop_tunnel">停止 DNS\n隧道</string>
+
+    <string name="label_connection_status">连接状态:</string>
+    <string name="status_disconnected">准备连接 (未连接)</string>
+    <string name="status_connected">已连接并锁定 (运行中)</string>
+    <string name="status_vpn_denied">VPN 权限被拒绝</string>
+
+    <string name="label_ping_live">实时延迟 (PING)</string>
+    <string name="label_jitter_live">网络抖动 (JITTER)</string>
+    <string name="ping_placeholder">-- ms</string>
+    <string name="jitter_placeholder">-- ms</string>
+    <string name="ping_ms_format">%1$d ms</string>
+    <string name="jitter_ms_format">%1$d ms</string>
+
+    <string name="auto_dns_status_idle">自动优选 DNS (每3分钟): 待机</string>
+    <string name="auto_dns_scanning">正在扫描最低延迟的加密 DNS 服务器…</string>
+    <string name="auto_dns_status_active">最佳 DNS: %1$s (%2$d ms) • 下次扫描: %3$s</string>
+    <string name="auto_dns_status_ready_result">已找到最快 DNS: %1$s (%2$d ms)</string>
+    <string name="auto_dns_scan_failed">当前无法连接 DNS 探测节点</string>
+    <string name="btn_scan_best_dns">立即优选 DNS</string>
+
+    <string name="label_download_rx">▲ 下载 (RX)</string>
+    <string name="label_upload_tx">▼ 上传 (TX)</string>
+    <string name="stats_zero">0.00 KB (0 KB/s)</string>
+    <string name="stats_format">%1$s (%2$s/s)</string>
+
+    <string name="label_locked_dns">已锁定 DNS 服务器:</string>
+
+    <string name="tech_specs_idle">自动优选 DNS (3分): 开启 | 省电与温控: 开启\n反追踪、广告拦截与防钓鱼: 开启</string>
+    <string name="tech_specs_active">模式: %1$s | 路由: %2$s (%3$d)\nUDP: %4$d | 防欺骗: %5$d | 护盾拦截: %6$d</string>
+
+    <string name="label_always_on_title">始终开启 VPN</string>
+    <string name="label_always_on_subtitle">重启后自动连接及系统 VPN 锁定</string>
+    <string name="toast_always_on_enabled">已启用：支持开机自启及系统 VPN 锁定</string>
+    <string name="btn_system_vpn_settings">打开 Android 始终开启 VPN 设置</string>
+
+    <string name="label_language_title">应用语言</string>
+    <string name="btn_change_language">更改</string>
+    <string name="dialog_choose_language_title">选择语言</string>
+    <string name="dialog_cancel">取消</string>
+
+    <string name="notif_channel_name">SRB Super Ping 活动隧道</string>
+    <string name="notif_channel_desc">实时延迟、抖动、每3分钟自动优选 DNS 与防护统计</string>
+    <string name="notif_title">SRB Super Ping • 已连接 (DNS 已锁定)</string>
+    <string name="notif_summary">延迟: %1$s • 抖动: %2$s | ▲ %3$s ▼ %4$s • %5$s</string>
+    <string name="notif_expanded">状态: 已连接运行中 • %1$s\n延迟: %2$s • 抖动: %3$s\n下载: %4$s (%5$s) • 上传: %6$s (%7$s)\n活动 DNS 路由: %8$s\n追踪: %9$d • 广告: %10$d • 钓鱼: %11$d • 欺骗: %12$d</string>
+    <string name="notif_action_disconnect">断开连接</string>
+
+    <string name="mode_smart_dns_ai">智能加密 DNS (3分钟自动)</string>
+    <string name="mode_route_hunt">开放 DNS 路由探测</string>
+    <string name="mode_relay_ready">开放 DNS 中继就绪 (%1$d 条路径)</string>
+    <string name="mode_clean_dns_path">纯净 DNS 路径 (%1$s)</string>
+    <string name="mode_rescanning">正在重新扫描 DNS 服务器…</string>
+    <string name="mode_tcp_fallback">TCP 备用通道已激活</string>
+    <string name="route_scanning">正在查找最佳 DNS…</string>
+    <string name="mode_doh_encrypted">加密 DoH (%1$s)</string>
+
+    <string name="encrypted_stats_idle">DoH 加密 DNS: 就绪 | IPv6 防泄漏: 开启 | 零日志内存缓存</string>
+    <string name="encrypted_stats_active">DoH: %1$d (内存缓存: %2$d) | Anti-DPI: %3$d • 代理: %4$s</string>
+    <string name="label_anti_dpi_title">Anti-DPI TLS 代理 (无服务器)</string>
+    <string name="label_anti_dpi_subtitle">在本地代理 127.0.0.1:8089 上通过 DoH 分片 TLS 握手 (HTTP/SOCKS5)</string>
+    <string name="btn_copy_proxy">复制本地代理</string>
+    <string name="toast_proxy_copied">已复制本地 Anti-DPI 代理: %1$s</string>
+    <string name="btn_test_bypass">测试 DoH 与绕过</string>
+    <string name="bypass_test_running">正在测试加密 DoH 路由与 TLS 分片…</string>
+    <string name="bypass_test_success">绕过有效: %1$s (%2$d ms) • TLS 分片正常 (%3$d ms)</string>
+    <string name="bypass_test_failed">绕过测试失败: %1$s</string>
+    <string name="bypass_test_error_generic">连接失败</string>
+
+    <string name="btn_privacy_charter">零日志隐私与自由宪章</string>
+    <string name="privacy_charter_title">零日志隐私与自由宪章</string>
+    <string name="privacy_charter_body">• 100% 本地零日志：DNS 过滤、优选延迟与威胁防护均在本地运行，绝不保存任何浏览历史。\n\n• 无账号、无广告、无追踪：无登录、无云端遥测、无广告 SDK 及明文流量。\n\n• 低功耗与防发热：息屏时自动暂停周期扫描，断开连接立即清空内存缓存。\n\n• DoH/DoT 与 IPv6 保护：全加密查询并拦截 IPv6 DNS 泄漏。\n\n• Anti-DPI 分片：本地代理 127.0.0.1:8089 无需外部服务器即可分片 TLS 握手。</string>
+
+    <string name="shield_panel_title">自动安全护盾</string>
+    <string name="shield_badge_active">自动开启</string>
+    <string name="shield_badge_paused">已暂停</string>
+    <string name="shield_counters_idle">追踪: 0 • 广告: 0 • 钓鱼: 0 • 欺骗: 0</string>
+    <string name="shield_counters_active">追踪: %1$d • 广告: %2$d • 钓鱼: %3$d • 欺骗: %4$d</string>
+    <string name="label_anti_tracking_title">增强反追踪</string>
+    <string name="label_anti_tracking_subtitle">自动拦截分析统计、设备遥测、指纹采集与追踪器</string>
+    <string name="label_ad_block_title">自动广告拦截</string>
+    <string name="label_ad_block_subtitle">拦截移动广告网络、弹窗与广告域名</string>
+    <string name="label_anti_phishing_title">自动防钓鱼与恶意拦截</string>
+    <string name="label_anti_phishing_subtitle">自动拦截诈骗、挖矿脚本与仿冒钓鱼域名</string>
+
+    <string name="btn_about_app">关于 SRB Super Ping</string>
+    <string name="about_dialog_title">关于 SRB Super Ping</string>
+    <string name="about_dialog_body">SRB Super Ping (v%1$s)\n开发者: Sohrab Ansari\nInstagram: X3yay\n\n安全与隐私保护：\n• 100%% 本地零日志：DNS 过滤、优选低延迟与安全护盾均在本地运行，绝不保存或上传浏览历史。\n• 无账号、无广告、无追踪：无登录、无云端遥测、无广告 SDK 及明文流量。\n• 加密 DNS 与 IPv6 防护：采用严格 TLS/SNI 校验的 DoH/DoT，防 IPv6 泄漏与伪造攻击。\n\n应用功能：\n• 每 3 分钟自动寻找最佳 DNS 并实时显示延迟与抖动\n• 无服务器 Anti-DPI TLS 分片代理 (127.0.0.1:8089 HTTP/SOCKS5)\n• 自动增强反追踪、广告拦截与防钓鱼安全护盾\n• 省电温控优化、常驻 VPN 与 15 种语言支持</string>
+</resources>

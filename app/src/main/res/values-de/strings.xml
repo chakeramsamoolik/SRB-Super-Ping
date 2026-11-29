@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">VERSCHLÜSSELTES DNS • AUTO-3M-BEST-PING • TRACKER/AD/PHISH-SCHUTZ</string>
+    <string name="btn_start_tunnel">DNS-TUNNEL\nSTARTEN</string>
+    <string name="btn_stop_tunnel">DNS-TUNNEL\nSTOPPEN</string>
+
+    <string name="label_connection_status">Verbindungsstatus:</string>
+    <string name="status_disconnected">Bereit zur Verbindung (GETRENNT)</string>
+    <string name="status_connected">Verbunden &amp; Gesichert (AKTIV)</string>
+    <string name="status_vpn_denied">VPN-Berechtigung verweigert</string>
+
+    <string name="label_ping_live">LIVE-PING</string>
+    <string name="label_jitter_live">JITTER</string>
+    <string name="ping_placeholder">-- ms</string>
+    <string name="jitter_placeholder">-- ms</string>
+    <string name="ping_ms_format">%1$d ms</string>
+    <string name="jitter_ms_format">%1$d ms</string>
+
+    <string name="auto_dns_status_idle">Auto-Best-DNS (alle 3 Min.): Bereit</string>
+    <string name="auto_dns_scanning">Verschlüsselte DNS-Server werden auf niedrigsten Ping geprüft…</string>
+    <string name="auto_dns_status_active">Bestes DNS: %1$s (%2$d ms) • Nächster 3m-Scan: %3$s</string>
+    <string name="auto_dns_status_ready_result">Schnellstes DNS gefunden: %1$s (%2$d ms)</string>
+    <string name="auto_dns_scan_failed">DNS-Prüfung derzeit nicht erreichbar</string>
+    <string name="btn_scan_best_dns">Bestes DNS finden</string>
+
+    <string name="label_download_rx">▲ Download (RX)</string>
+    <string name="label_upload_tx">▼ Upload (TX)</string>
+    <string name="stats_zero">0.00 KB (0 KB/s)</string>
+    <string name="stats_format">%1$s (%2$s/s)</string>
+
+    <string name="label_locked_dns">Gesperrte DNS-Server:</string>
+
+    <string name="tech_specs_idle">Auto-Best-DNS (3m): EIN | Akku- &amp; Wärmeschutz: EIN\nAnti-Tracking, Werbe- &amp; Phishing-Schutz: EIN</string>
+    <string name="tech_specs_active">Modus: %1$s | Route: %2$s (%3$d)\nUDP: %4$d | Spoof: %5$d | Schutz blockiert: %6$d</string>
+
+    <string name="label_always_on_title">Always-On-VPN</string>
+    <string name="label_always_on_subtitle">Auto-Verbindung nach Neustart &amp; System-VPN-Sperre</string>
+    <string name="toast_always_on_enabled">Aktiviert: Auto-Start nach Neustart + System-VPN-Sperre verfügbar</string>
+    <string name="btn_system_vpn_settings">Android Always-On-VPN-Einstellungen öffnen</string>
+
+    <string name="label_language_title">App-Sprache</string>
+    <string name="btn_change_language">Ändern</string>
+    <string name="dialog_choose_language_title">Sprache wählen</string>
+    <string name="dialog_cancel">Abbrechen</string>
+
+    <string name="notif_channel_name">SRB Super Ping Aktiver Tunnel</string>
+    <string name="notif_channel_desc">Live-Ping, Jitter, automatische 3-Minuten-DNS-Optimierung und Schutzzähler</string>
+    <string name="notif_title">SRB Super Ping • Verbunden (DNS gesichert)</string>
+    <string name="notif_summary">Ping: %1$s • Jitter: %2$s | ▲ %3$s ▼ %4$s • %5$s</string>
+    <string name="notif_expanded">Status: Verbunden &amp; Aktiv • %1$s\nPing: %2$s • Jitter: %3$s\nDownload: %4$s (%5$s) • Upload: %6$s (%7$s)\nAktive DNS-Route: %8$s\nTracker: %9$d • Werbung: %10$d • Phishing: %11$d • Spoof: %12$d</string>
+    <string name="notif_action_disconnect">Trennen</string>
+
+    <string name="mode_smart_dns_ai">Intelligentes DNS (Auto 3m)</string>
+    <string name="mode_route_hunt">Offene DNS-Routensuche</string>
+    <string name="mode_relay_ready">Offenes DNS-Relay bereit (%1$d Pfade)</string>
+    <string name="mode_clean_dns_path">Sauberer DNS-Pfad (%1$s)</string>
+    <string name="mode_rescanning">DNS-Server werden neu gescannt…</string>
+    <string name="mode_tcp_fallback">TCP-Fallback aktiv</string>
+    <string name="route_scanning">Suche bestes DNS…</string>
+    <string name="mode_doh_encrypted">Verschlüsseltes DoH (%1$s)</string>
+
+    <string name="encrypted_stats_idle">DoH Verschlüsseltes DNS: Bereit | IPv6-Leckschutz: EIN | Zero-Log RAM-Cache</string>
+    <string name="encrypted_stats_active">DoH: %1$d (RAM-Cache: %2$d) | Anti-DPI: %3$d • Proxy: %4$s</string>
+    <string name="label_anti_dpi_title">Anti-DPI TLS-Proxy (Ohne Server)</string>
+    <string name="label_anti_dpi_subtitle">Teilt TLS-ClientHello-Pakete über DoH auf lokalem Proxy 127.0.0.1:8089 (HTTP/SOCKS5)</string>
+    <string name="btn_copy_proxy">Lokalen Proxy kopieren</string>
+    <string name="toast_proxy_copied">Lokaler Anti-DPI-Proxy kopiert: %1$s</string>
+    <string name="btn_test_bypass">DoH &amp; Bypass testen</string>
+    <string name="bypass_test_running">Teste verschlüsselte DoH-Routen und TLS-Fragmentierung…</string>
+    <string name="bypass_test_success">Bypass aktiv: %1$s (%2$d ms) • TLS-Fragmentierung OK (%3$d ms)</string>
+    <string name="bypass_test_failed">Bypass-Test fehlgeschlagen: %1$s</string>
+    <string name="bypass_test_error_generic">Verbindungsfehler</string>
+
+    <string name="btn_privacy_charter">Zero-Log-Datenschutz- &amp; Freiheitscharta</string>
+    <string name="privacy_charter_title">Zero-Log-Datenschutz- &amp; Freiheitscharta</string>
+    <string name="privacy_charter_body">• 100 % lokal &amp; ohne Protokolle: Alle Filter, Ping-Tests und Bedrohungsschutze laufen lokal ohne Speicherung von Browserverlauf.\n\n• Keine Konten, Werbung oder Tracker: Keine Anmeldung, keine Cloud-Telemetrie, keine Werbe-SDKs und kein unverschlüsselter Verkehr.\n\n• Akku- &amp; Wärmeschonend: Periodische Tests pausieren bei ausgeschaltetem Bildschirm automatisch; der RAM-Cache wird beim Trennen geleert.\n\n• DoH/DoT &amp; IPv6-Schutz: Abfragen laufen verschlüsselt mit Schutz vor IPv6-DNS-Lecks.\n\n• Anti-DPI-Fragmentierung: Der lokale Proxy 127.0.0.1:8089 zerteilt TLS-Handshakes ohne Drittanbieter-Server.</string>
+
+    <string name="shield_panel_title">Automatische Schutzschilde</string>
+    <string name="shield_badge_active">AUTO AKTIV</string>
+    <string name="shield_badge_paused">PAUSIERT</string>
+    <string name="shield_counters_idle">Tracker: 0 • Werbung: 0 • Phishing: 0 • Spoof: 0</string>
+    <string name="shield_counters_active">Tracker: %1$d • Werbung: %2$d • Phishing: %3$d • Spoof: %4$d</string>
+    <string name="label_anti_tracking_title">Erweitertes Anti-Tracking</string>
+    <string name="label_anti_tracking_subtitle">Blockiert automatisch Analysen, Telemetrie, Fingerprinting und App-Tracker</string>
+    <string name="label_ad_block_title">Automatischer Werbeblocker</string>
+    <string name="label_ad_block_subtitle">Blockiert Werbenetzwerke, Pop-ups und Werbe-Domains</string>
+    <string name="label_anti_phishing_title">Automatischer Phishing- &amp; Malware-Schutz</string>
+    <string name="label_anti_phishing_subtitle">Blockiert Betrugs-, Cryptojacking- und gefälschte Phishing-Domains</string>
+
+    <string name="btn_about_app">Über SRB Super Ping</string>
+    <string name="about_dialog_title">Über SRB Super Ping</string>
+    <string name="about_dialog_body">SRB Super Ping (v%1$s)\nEntwickler: Sohrab Ansari\nInstagram: X3yay\n\nSicherheit &amp; Datenschutz:\n• 100 %% lokal &amp; ohne Logs: DNS-Filterung, Ping-Auswahl und Schutz laufen lokal ohne Speicherung von Browserverlauf.\n• Keine Konten, Werbung oder Tracker: Keine Anmeldung, keine Cloud-Telemetrie, keine Werbe-SDKs.\n• Verschlüsseltes DNS &amp; IPv6-Schutz: DoH/DoT mit strenger Zertifikatsprüfung, IPv6-Leckschutz und Spoof-Abwehr.\n\nFunktionen:\n• Automatische Best-DNS-Suche alle 3 Minuten mit Live-Ping &amp; Jitter\n• Serverloser Anti-DPI TLS-Proxy (127.0.0.1:8089 HTTP/SOCKS5)\n• Automatischer Anti-Tracking-, Werbeblocker- &amp; Phishing-Schutz\n• Akku- &amp; Wärmeschonung sowie 15 Sprachen</string>
+</resources>

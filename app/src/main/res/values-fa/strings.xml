@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">\u2066DNS\u2069 رمزنگاری‌شده • یافتن خودکار بهترین پینگ (هر ۳ دقیقه) • سپر سه‌گانه</string>
+    <string name="btn_start_tunnel">اتصال تونل\nامن \u2066DNS\u2069</string>
+    <string name="btn_stop_tunnel">قطع اتصال\nتونل \u2066DNS\u2069</string>
+
+    <string name="label_connection_status">وضعیت اتصال:</string>
+    <string name="status_disconnected">آماده اتصال (قطع)</string>
+    <string name="status_connected">متصل و قفل‌شده (\u2066ACTIVE\u2069)</string>
+    <string name="status_vpn_denied">مجوز \u2066VPN\u2069 رد شد</string>
+
+    <string name="label_ping_live">پینگ لحظه‌ای</string>
+    <string name="label_jitter_live">جیتر لحظه‌ای</string>
+    <string name="ping_placeholder">\u2066-- ms\u2069</string>
+    <string name="jitter_placeholder">\u2066-- ms\u2069</string>
+    <string name="ping_ms_format">\u2066%1$d ms\u2069</string>
+    <string name="jitter_ms_format">\u2066%1$d ms\u2069</string>
+
+    <string name="auto_dns_status_idle">انتخاب خودکار بهترین \u2066DNS\u2069 (هر ۳ دقیقه): آماده</string>
+    <string name="auto_dns_scanning">در حال سنجش پینگ سرورهای رمزنگاری‌شده برای کمترین تأخیر…</string>
+    <string name="auto_dns_status_active">بهترین \u2066DNS\u2069: \u2066%1$s\u2069 (\u2066%2$d ms\u2069) • آزمون بعدی: \u2066%3$s\u2069</string>
+    <string name="auto_dns_status_ready_result">سریع‌ترین \u2066DNS\u2069 یافت‌شده: \u2066%1$s\u2069 (\u2066%2$d ms\u2069)</string>
+    <string name="auto_dns_scan_failed">امکان بررسی سرورهای \u2066DNS\u2069 در این لحظه وجود ندارد</string>
+    <string name="btn_scan_best_dns">یافتن بهترین \u2066DNS\u2069</string>
+
+    <string name="label_download_rx">▲ دریافت (\u2066RX\u2069)</string>
+    <string name="label_upload_tx">▼ ارسال (\u2066TX\u2069)</string>
+    <string name="stats_zero">\u20660.00 KB (0 KB/s)\u2069</string>
+    <string name="stats_format">\u2066%1$s (%2$s/s)\u2069</string>
+
+    <string name="label_locked_dns">سرورهای \u2066DNS\u2069 قفل‌شده:</string>
+
+    <string name="tech_specs_idle">یافتن خودکار بهترین \u2066DNS\u2069 (۳ دقیقه‌ای): فعال | بهینه‌ساز باتری و دما: فعال\nضدردیابی، ضدتبلیغات و ضدفیشینگ خودکار: فعال</string>
+    <string name="tech_specs_active">حالت: \u2067%1$s\u2069 | مسیر: \u2066%2$s (%3$d)\u2069\nبسته‌های \u2066UDP\u2069: \u2066%4$d\u2069 | ضدجعل: \u2066%5$d\u2069 | سپر مسدودشده: \u2066%6$d\u2069</string>
+
+    <string name="label_always_on_title">اتصال همیشگی \u2066VPN\u2069</string>
+    <string name="label_always_on_subtitle">اتصال خودکار پس از راه‌اندازی مجدد و قفل سیستمی</string>
+    <string name="toast_always_on_enabled">اتصال خودکار پس از راه‌اندازی و قفل \u2066VPN\u2069 فعال شد</string>
+    <string name="btn_system_vpn_settings">باز کردن تنظیمات \u2066VPN\u2069 همیشگی اندروید</string>
+
+    <string name="label_language_title">زبان برنامه</string>
+    <string name="btn_change_language">تغییر زبان</string>
+    <string name="dialog_choose_language_title">انتخاب زبان</string>
+    <string name="dialog_cancel">لغو</string>
+
+    <string name="notif_channel_name">تونل فعال \u2066SRB Super Ping\u2069</string>
+    <string name="notif_channel_desc">نمایش زنده پینگ، جیتر، بهینه‌سازی سه‌دقیقه‌ای \u2066DNS\u2069 و آمار مسدودسازی</string>
+    <string name="notif_title">\u2066SRB Super Ping\u2069 • متصل (\u2066DNS\u2069 قفل‌شده)</string>
+    <string name="notif_summary">پینگ: \u2066%1$s\u2069 • جیتر: \u2066%2$s\u2069 | ▲ \u2066%3$s\u2069 ▼ \u2066%4$s\u2069 • \u2067%5$s\u2069</string>
+    <string name="notif_expanded">وضعیت: متصل و فعال • \u2067%1$s\u2069\nپینگ: \u2066%2$s\u2069 • جیتر: \u2066%3$s\u2069\nدریافت: \u2066%4$s (%5$s)\u2069 • ارسال: \u2066%6$s (%7$s)\u2069\nمسیر فعال \u2066DNS\u2069: \u2066%8$s\u2069\nردیاب: \u2066%9$d\u2069 • تبلیغ: \u2066%10$d\u2069 • فیشینگ: \u2066%11$d\u2069 • جعل: \u2066%12$d\u2069</string>
+    <string name="notif_action_disconnect">قطع اتصال</string>
+
+    <string name="mode_smart_dns_ai">\u2066DNS\u2069 رمزنگاری‌شده هوشمند (هر ۳ دقیقه)</string>
+    <string name="mode_route_hunt">جست‌وجوی مسیر آزاد \u2066DNS\u2069</string>
+    <string name="mode_relay_ready">مسیر آزاد \u2066DNS\u2069 آماده (\u2066%1$d\u2069 مسیر)</string>
+    <string name="mode_clean_dns_path">مسیر پاک \u2066DNS\u2069 (\u2066%1$s\u2069)</string>
+    <string name="mode_rescanning">در حال جست‌وجوی مجدد سرورهای \u2066DNS\u2069…</string>
+    <string name="mode_tcp_fallback">مسیر پشتیبان \u2066TCP\u2069 فعال</string>
+    <string name="route_scanning">در حال یافتن بهترین \u2066DNS\u2069…</string>
+    <string name="mode_doh_encrypted">\u2066DoH\u2069 رمزنگاری‌شده (\u2066%1$s\u2069)</string>
+
+    <string name="encrypted_stats_idle">\u2066DNS\u2069 رمزنگاری‌شده \u2066DoH\u2069: آماده | محافظ نشت \u2066IPv6\u2069: فعال | کش موقت \u2066RAM\u2069</string>
+    <string name="encrypted_stats_active">\u2066DoH\u2069: \u2066%1$d\u2069 (کش \u2066RAM\u2069: \u2066%2$d\u2069) | ضد\u2066DPI\u2069: \u2066%3$d\u2069 • پروکسی: \u2066%4$s\u2069</string>
+    <string name="label_anti_dpi_title">پروکسی ضدسانسور \u2066TLS\u2069 (بدون سرور)</string>
+    <string name="label_anti_dpi_subtitle">تکه‌تکه کردن بسته‌های \u2066TLS\u2069 همراه با \u2066DoH\u2069 روی پروکسی محلی \u2066127.0.0.1:8089\u2069 (\u2066HTTP/SOCKS5\u2069)</string>
+    <string name="btn_copy_proxy">کپی نشانی پروکسی</string>
+    <string name="toast_proxy_copied">پروکسی محلی ضدسانسور کپی شد: \u2066%1$s\u2069</string>
+    <string name="btn_test_bypass">تست دور زدن سانسور</string>
+    <string name="bypass_test_running">در حال آزمایش مسیرهای رمزنگاری‌شده کلادفلر و تکه‌تکه کردن \u2066TLS\u2069…</string>
+    <string name="bypass_test_success">عبور موفق: \u2067%1$s\u2069 (\u2066%2$d ms\u2069) • تکه‌تکه کردن \u2066TLS\u2069 فعال (\u2066%3$d ms\u2069)</string>
+    <string name="bypass_test_failed">آزمایش عبور ناموفق بود: \u2067%1$s\u2069</string>
+    <string name="bypass_test_error_generic">خطا در برقراری ارتباط</string>
+
+    <string name="btn_privacy_charter">منشور حریم شخصی بدون لاگ و آزادی دسترسی</string>
+    <string name="privacy_charter_title">منشور حریم شخصی بدون لاگ و آزادی دسترسی</string>
+    <string name="privacy_charter_body">• صددرصد محلی و بدون ثبت سابقه: تمام پالایش‌های امنیتی، انتخاب بهترین \u2066DNS\u2069 و محافظت در برابر تهدیدها به‌صورت کاملاً محلی انجام می‌شود و هیچ تاریخچه‌ای روی حافظه ذخیره نمی‌گردد.\n\n• بدون حساب ابری، تبلیغ یا ردیاب: برنامه فاقد ورود کاربری، سرویس ابری، تبلیغات، ردیاب آماری و ترافیک رمزنشده است.\n\n• مصرف بهینه باتری و جلوگیری از داغ شدن: آزمون خودکار سه‌دقیقه‌ای هنگام خاموش شدن صفحه متوقف می‌شود و کش موقت \u2066RAM\u2069 با قطع اتصال فوراً پاک می‌گردد.\n\n• رمزنگاری نام دامنه و محافظت \u2066IPv6\u2069: درخواست‌ها از طریق \u2066DoH\u2069 و پشتیبان \u2066DoT\u2069 همراه با مسدودسازی نشت \u2066IPv6\u2069 ارسال می‌شوند.\n\n• پروکسی محلی ضدسانسور: پروکسی \u2066127.0.0.1:8089\u2069 بسته‌های آغازین \u2066TLS\u2069 را برای عبور از فیلترینگ هوشمند بدون سرور خارجی تکه‌تکه می‌کند.</string>
+
+    <string name="shield_panel_title">سپرهای محافظتی خودکار</string>
+    <string name="shield_badge_active">فعال خودکار</string>
+    <string name="shield_badge_paused">متوقف</string>
+    <string name="shield_counters_idle">ردیاب: ۰ • تبلیغات: ۰ • فیشینگ: ۰ • ضدجعل: ۰</string>
+    <string name="shield_counters_active">ردیاب: \u2066%1$d\u2069 • تبلیغات: \u2066%2$d\u2069 • فیشینگ: \u2066%3$d\u2069 • ضدجعل: \u2066%4$d\u2069</string>
+    <string name="label_anti_tracking_title">ضدردیابی پیشرفته</string>
+    <string name="label_anti_tracking_subtitle">مسدودسازی خودکار ردیاب‌ها، تله‌متری سیستمی و جمع‌آوری داده برنامه‌ها</string>
+    <string name="label_ad_block_title">ضدتبلیغات خودکار</string>
+    <string name="label_ad_block_subtitle">مسدودسازی شبکه‌های تبلیغاتی، پنجره‌های مزاحم و دامنه‌های تبلیغاتی</string>
+    <string name="label_anti_phishing_title">ضدفیشینگ و بدافزار خودکار</string>
+    <string name="label_anti_phishing_subtitle">مسدودسازی خودکار سایت‌های کلاهبرداری، استخراج رمزارز و جعل هویت</string>
+
+    <string name="btn_about_app">درباره \u2066SRB Super Ping\u2069</string>
+    <string name="about_dialog_title">درباره \u2066SRB Super Ping\u2069</string>
+    <string name="about_dialog_body">\u2066SRB Super Ping\u2069 (نسخه \u2066%1$s\u2069)\nسازنده: \u2066Sohrab Ansari\u2069\nاینستاگرام: \u2066Instagram: X3yay\u2069\n\nامنیت و حفظ حریم شخصی کاربر:\n• صددرصد محلی و بدون ثبت لاگ: تمام پالایش‌های \u2066DNS\u2069، انتخاب سریع‌ترین سرور و سپرهای امنیتی روی دستگاه انجام می‌شود و هیچ تاریخچه‌ای ذخیره یا ارسال نمی‌گردد.\n• بدون حساب کاربری، تبلیغ یا ردیاب: فاقد ورود اجباری، تله‌متری ابری، تبلیغات و ترافیک رمزنشده.\n• رمزنگاری و محافظت کامل: استفاده از \u2066DoH\u2069 و \u2066DoT\u2069 همراه با تایید گواهی امنیتی، مسدودسازی نشت \u2066IPv6\u2069 و جلوگیری از جعل بسته.\n\nامکانات برنامه:\n• یافتن خودکار بهترین \u2066DNS\u2069 هر ۳ دقیقه و نمایش زنده پینگ و جیتر\n• پروکسی ضدسانسور محلی بدون سرور (\u2066127.0.0.1:8089\u2069) با تکه‌تکه کردن \u2066TLS\u2069\n• سپرهای خودکار ضدردیابی پیشرفته، ضدتبلیغات و ضدفیشینگ\n• بهینه‌سازی مصرف باتری و جلوگیری از داغ شدن، اتصال همیشگی \u2066VPN\u2069 و پشتیبانی از ۱۵ زبان</string>
+</resources>

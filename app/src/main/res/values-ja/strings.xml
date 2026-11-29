@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">暗号化DNS • 3分毎の最速Ping自動選択 • 追跡/広告/フィッシング防御</string>
+    <string name="btn_start_tunnel">DNSトンネル\n開始</string>
+    <string name="btn_stop_tunnel">DNSトンネル\n停止</string>
+
+    <string name="label_connection_status">接続状態:</string>
+    <string name="status_disconnected">接続準備完了 (未接続)</string>
+    <string name="status_connected">接続中・ロック済み (有効)</string>
+    <string name="status_vpn_denied">VPN権限が拒否されました</string>
+
+    <string name="label_ping_live">ライブ PING</string>
+    <string name="label_jitter_live">ジッター (JITTER)</string>
+    <string name="ping_placeholder">-- ms</string>
+    <string name="jitter_placeholder">-- ms</string>
+    <string name="ping_ms_format">%1$d ms</string>
+    <string name="jitter_ms_format">%1$d ms</string>
+
+    <string name="auto_dns_status_idle">自動最速DNS (3分毎): 待機中</string>
+    <string name="auto_dns_scanning">最小Pingの暗号化DNSサーバーをスキャン中…</string>
+    <string name="auto_dns_status_active">最速DNS: %1$s (%2$d ms) • 次回3分スキャン: %3$s</string>
+    <string name="auto_dns_status_ready_result">最速DNSを検出: %1$s (%2$d ms)</string>
+    <string name="auto_dns_scan_failed">現在DNSプローブに到達できません</string>
+    <string name="btn_scan_best_dns">最速DNSを検索</string>
+
+    <string name="label_download_rx">▲ 受信 (RX)</string>
+    <string name="label_upload_tx">▼ 送信 (TX)</string>
+    <string name="stats_zero">0.00 KB (0 KB/s)</string>
+    <string name="stats_format">%1$s (%2$s/s)</string>
+
+    <string name="label_locked_dns">ロック中のDNSサーバー:</string>
+
+    <string name="tech_specs_idle">自動最速DNS (3分): ON | 省電力・発熱対策: ON\n追跡・広告・フィッシング自動防御: ON</string>
+    <string name="tech_specs_active">モード: %1$s | ルート: %2$s (%3$d)\nUDP: %4$d | 偽装防止: %5$d | 防御ブロック: %6$d</string>
+
+    <string name="label_always_on_title">常時接続VPN</string>
+    <string name="label_always_on_subtitle">再起動後の自動接続とシステムVPNロック</string>
+    <string name="toast_always_on_enabled">有効化: 起動時自動接続とシステムVPNロックが利用可能</string>
+    <string name="btn_system_vpn_settings">Android 常時接続VPN設定を開く</string>
+
+    <string name="label_language_title">アプリ言語</string>
+    <string name="btn_change_language">変更</string>
+    <string name="dialog_choose_language_title">言語を選択</string>
+    <string name="dialog_cancel">キャンセル</string>
+
+    <string name="notif_channel_name">SRB Super Ping アクティブトンネル</string>
+    <string name="notif_channel_desc">ライブPing・ジッター、3分毎のDNS最適化、ブロック統計</string>
+    <string name="notif_title">SRB Super Ping • 接続中 (DNS保護)</string>
+    <string name="notif_summary">Ping: %1$s • Jitter: %2$s | ▲ %3$s ▼ %4$s • %5$s</string>
+    <string name="notif_expanded">状態: 接続中・有効 • %1$s\nPing: %2$s • Jitter: %3$s\n受信: %4$s (%5$s) • 送信: %6$s (%7$s)\n有効DNSルート: %8$s\n追跡: %9$d • 広告: %10$d • フィッシング: %11$d • 偽装: %12$d</string>
+    <string name="notif_action_disconnect">切断</string>
+
+    <string name="mode_smart_dns_ai">スマート暗号化DNS (3分自動)</string>
+    <string name="mode_route_hunt">オープンDNSルート探索</string>
+    <string name="mode_relay_ready">オープンDNSリレー準備完了 (%1$d 経路)</string>
+    <string name="mode_clean_dns_path">クリーンDNSパス (%1$s)</string>
+    <string name="mode_rescanning">DNSサーバーを再スキャン中…</string>
+    <string name="mode_tcp_fallback">TCPフォールバック有効</string>
+    <string name="route_scanning">最速DNSをスキャン中…</string>
+    <string name="mode_doh_encrypted">暗号化DoH (%1$s)</string>
+
+    <string name="encrypted_stats_idle">DoH暗号化DNS: 準備完了 | IPv6漏洩防止: ON | ゼロログRAMキャッシュ</string>
+    <string name="encrypted_stats_active">DoH: %1$d (RAMキャッシュ: %2$d) | Anti-DPI: %3$d • プロキシ: %4$s</string>
+    <string name="label_anti_dpi_title">Anti-DPI TLSプロキシ (サーバー不要)</string>
+    <string name="label_anti_dpi_subtitle">ローカルプロキシ 127.0.0.1:8089 でDoH経由のTLSパケットを分割</string>
+    <string name="btn_copy_proxy">ローカルプロキシをコピー</string>
+    <string name="toast_proxy_copied">ローカルAnti-DPIプロキシをコピー: %1$s</string>
+    <string name="btn_test_bypass">DoHと回避をテスト</string>
+    <string name="bypass_test_running">暗号化DoHルートとTLS分割をテスト中…</string>
+    <string name="bypass_test_success">回避有効: %1$s (%2$d ms) • TLS分割OK (%3$d ms)</string>
+    <string name="bypass_test_failed">回避テスト失敗: %1$s</string>
+    <string name="bypass_test_error_generic">接続エラー</string>
+
+    <string name="btn_privacy_charter">ゼロログ・プライバシーと自由憲章</string>
+    <string name="privacy_charter_title">ゼロログ・プライバシーと自由憲章</string>
+    <string name="privacy_charter_body">• 100%ローカル＆ゼロログ: DNSフィルタリング、最速Ping選択、脅威防御はすべて端末内で完結し履歴を保存しません。\n\n• アカウント・広告・トラッカーなし: ログイン不要、外部テレメトリなし、広告SDKや平文通信もありません。\n\n• 省電力・発熱低減: 画面オフ時は定期スキャンを停止し、切断時にRAMキャッシュを即座に消去します。\n\n• DoH/DoT＆IPv6保護: 暗号化クエリとIPv6漏洩ブロックを実行します。\n\n• Anti-DPI分割: 127.0.0.1:8089 のローカルプロキシが外部サーバーなしでTLSハンドシェイクを分割します。</string>
+
+    <string name="shield_panel_title">自動保護シールド</string>
+    <string name="shield_badge_active">自動有効</string>
+    <string name="shield_badge_paused">一時停止</string>
+    <string name="shield_counters_idle">追跡: 0 • 広告: 0 • フィッシング: 0 • 偽装: 0</string>
+    <string name="shield_counters_active">追跡: %1$d • 広告: %2$d • フィッシング: %3$d • 偽装: %4$d</string>
+    <string name="label_anti_tracking_title">強化アンチトラッキング</string>
+    <string name="label_anti_tracking_subtitle">分析、テレメトリ、フィンガープリント、アプリ追跡を自動遮断</string>
+    <string name="label_ad_block_title">自動広告ブロック</string>
+    <string name="label_ad_block_subtitle">広告ネットワーク、ポップアップ、広告ドメインを遮断</string>
+    <string name="label_anti_phishing_title">自動フィッシング＆マルウェア対策</string>
+    <string name="label_anti_phishing_subtitle">詐欺、クリプトジャッキング、偽装フィッシングサイトを遮断</string>
+
+    <string name="btn_about_app">SRB Super Ping について</string>
+    <string name="about_dialog_title">SRB Super Ping について</string>
+    <string name="about_dialog_body">SRB Super Ping (v%1$s)\n開発者: Sohrab Ansari\nInstagram: X3yay\n\nセキュリティとプライバシー保護:\n• 100%%ローカル＆ゼロログ: DNSフィルタリング、最速Ping選択、脅威防御はすべて端末内で動作し履歴を一切保存しません。\n• アカウント・広告・トラッカーなし: ログイン、クラウド計測、広告SDK、平文通信はありません。\n• 暗号化DNS＆IPv6保護: 厳格なTLS検証を備えたDoH/DoT、IPv6漏洩防止、スプーフィング対策を搭載。\n\n主な機能:\n• 3分毎の自動最速DNS検出とライブPing / ジッター表示\n• サーバー不要のAnti-DPI TLS分割プロキシ (127.0.0.1:8089 HTTP/SOCKS5)\n• 自動アンチトラッキング、広告ブロック、フィッシング対策シールド\n• 省電力・発熱低減、常時VPN、15言語対応</string>
+</resources>

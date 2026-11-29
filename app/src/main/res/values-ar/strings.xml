@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">\u2066DNS\u2069 مشفّر • اختيار أسرع خادم كل ٣ دقائق • درع الحماية الثلاثي</string>
+    <string name="btn_start_tunnel">تشغيل نفق\n\u2066DNS\u2069</string>
+    <string name="btn_stop_tunnel">إيقاف نفق\n\u2066DNS\u2069</string>
+
+    <string name="label_connection_status">حالة الاتصال:</string>
+    <string name="status_disconnected">جاهز للاتصال (غير متصل)</string>
+    <string name="status_connected">متصل ومؤمّن (\u2066ACTIVE\u2069)</string>
+    <string name="status_vpn_denied">تم رفض إذن \u2066VPN\u2069</string>
+
+    <string name="label_ping_live">البينغ المباشر</string>
+    <string name="label_jitter_live">التذبذب (\u2066JITTER\u2069)</string>
+    <string name="ping_placeholder">\u2066-- ms\u2069</string>
+    <string name="jitter_placeholder">\u2066-- ms\u2069</string>
+    <string name="ping_ms_format">\u2066%1$d ms\u2069</string>
+    <string name="jitter_ms_format">\u2066%1$d ms\u2069</string>
+
+    <string name="auto_dns_status_idle">أفضل \u2066DNS\u2069 تلقائي (كل ٣ دقائق): جاهز</string>
+    <string name="auto_dns_scanning">جاري فحص خوادم \u2066DNS\u2069 المشفرة لأقل زمن استجابة…</string>
+    <string name="auto_dns_status_active">أفضل \u2066DNS\u2069: \u2066%1$s\u2069 (\u2066%2$d ms\u2069) • الفحص التالي: \u2066%3$s\u2069</string>
+    <string name="auto_dns_status_ready_result">أسرع \u2066DNS\u2069 تم العثور عليه: \u2066%1$s\u2069 (\u2066%2$d ms\u2069)</string>
+    <string name="auto_dns_scan_failed">تعذر فحص خوادم \u2066DNS\u2069 حاليًا</string>
+    <string name="btn_scan_best_dns">فحص أسرع \u2066DNS\u2069</string>
+
+    <string name="label_download_rx">▲ التنزيل (\u2066RX\u2069)</string>
+    <string name="label_upload_tx">▼ الرفع (\u2066TX\u2069)</string>
+    <string name="stats_zero">\u20660.00 KB (0 KB/s)\u2069</string>
+    <string name="stats_format">\u2066%1$s (%2$s/s)\u2069</string>
+
+    <string name="label_locked_dns">خوادم \u2066DNS\u2069 المؤمّنة:</string>
+
+    <string name="tech_specs_idle">أسرع \u2066DNS\u2069 تلقائي (٣د): مفعّل | توفير البطارية والحرارة: مفعّل\nمنع التتبع والإعلانات والتصيد التلقائي: مفعّل</string>
+    <string name="tech_specs_active">الوضع: \u2067%1$s\u2069 | المسار: \u2066%2$s (%3$d)\u2069\n\u2066UDP\u2069: \u2066%4$d\u2069 | منع التزييف: \u2066%5$d\u2069 | حظر الدروع: \u2066%6$d\u2069</string>
+
+    <string name="label_always_on_title">\u2066VPN\u2069 الدائم</string>
+    <string name="label_always_on_subtitle">اتصال تلقائي بعد إعادة التشغيل وقفل النظام</string>
+    <string name="toast_always_on_enabled">تم التفعيل: اتصال تلقائي عند الإقلاع مع دعم قفل النظام</string>
+    <string name="btn_system_vpn_settings">فتح إعدادات \u2066VPN\u2069 الدائم في أندرويد</string>
+
+    <string name="label_language_title">لغة التطبيق</string>
+    <string name="btn_change_language">تغيير</string>
+    <string name="dialog_choose_language_title">اختر اللغة</string>
+    <string name="dialog_cancel">إلغاء</string>
+
+    <string name="notif_channel_name">نفق \u2066SRB Super Ping\u2069 النشط</string>
+    <string name="notif_channel_desc">البينغ والتذبذب المباشر وتحسين \u2066DNS\u2069 كل ٣ دقائق وإحصاءات الحماية</string>
+    <string name="notif_title">\u2066SRB Super Ping\u2069 • متصل (\u2066DNS\u2069 مؤمّن)</string>
+    <string name="notif_summary">البينغ: \u2066%1$s\u2069 • التذبذب: \u2066%2$s\u2069 | ▲ \u2066%3$s\u2069 ▼ \u2066%4$s\u2069 • \u2067%5$s\u2069</string>
+    <string name="notif_expanded">الحالة: متصل ونشط • \u2067%1$s\u2069\nالبينغ: \u2066%2$s\u2069 • التذبذب: \u2066%3$s\u2069\nالتنزيل: \u2066%4$s (%5$s)\u2069 • الرفع: \u2066%6$s (%7$s)\u2069\nمسار \u2066DNS\u2069 النشط: \u2066%8$s\u2069\nالتتبع: \u2066%9$d\u2069 • الإعلانات: \u2066%10$d\u2069 • التصيد: \u2066%11$d\u2069 • التزييف: \u2066%12$d\u2069</string>
+    <string name="notif_action_disconnect">قطع الاتصال</string>
+
+    <string name="mode_smart_dns_ai">\u2066DNS\u2069 مشفّر ذكي (كل ٣ دقائق)</string>
+    <string name="mode_route_hunt">البحث عن مسار \u2066DNS\u2069 مفتوح</string>
+    <string name="mode_relay_ready">مرحل \u2066DNS\u2069 جاهز (\u2066%1$d\u2069 مسار)</string>
+    <string name="mode_clean_dns_path">مسار \u2066DNS\u2069 نظيف (\u2066%1$s\u2069)</string>
+    <string name="mode_rescanning">إعادة فحص خوادم \u2066DNS\u2069…</string>
+    <string name="mode_tcp_fallback">وضع \u2066TCP\u2069 الاحتياطي نشط</string>
+    <string name="route_scanning">جاري البحث عن أفضل \u2066DNS\u2069…</string>
+    <string name="mode_doh_encrypted">\u2066DoH\u2069 مشفر (\u2066%1$s\u2069)</string>
+
+    <string name="encrypted_stats_idle">\u2066DoH\u2069 المشفر: جاهز | منع تسرب \u2066IPv6\u2069: مفعّل | ذاكرة مؤقتة دون سجلات</string>
+    <string name="encrypted_stats_active">\u2066DoH\u2069: \u2066%1$d\u2069 (ذاكرة \u2066RAM\u2069: \u2066%2$d\u2069) | ضد \u2066DPI\u2069: \u2066%3$d\u2069 • البروكسي: \u2066%4$s\u2069</string>
+    <string name="label_anti_dpi_title">بروكسي \u2066Anti-DPI TLS\u2069 (بدون خادم)</string>
+    <string name="label_anti_dpi_subtitle">تجزئة حزم \u2066TLS\u2069 مع \u2066DoH\u2069 على البروكسي المحلي \u2066127.0.0.1:8089\u2069 (\u2066HTTP/SOCKS5\u2069)</string>
+    <string name="btn_copy_proxy">نسخ البروكسي المحلي</string>
+    <string name="toast_proxy_copied">تم نسخ البروكسي المحلي: \u2066%1$s\u2069</string>
+    <string name="btn_test_bypass">اختبار \u2066DoH\u2069 وتجاوز الحجب</string>
+    <string name="bypass_test_running">جاري اختبار مسارات \u2066DoH\u2069 المشفرة وتجزئة \u2066TLS\u2069…</string>
+    <string name="bypass_test_success">التجاوز نشط: \u2067%1$s\u2069 (\u2066%2$d ms\u2069) • تجزئة \u2066TLS\u2069 ناجحة (\u2066%3$d ms\u2069)</string>
+    <string name="bypass_test_failed">فشل اختبار التجاوز: \u2067%1$s\u2069</string>
+    <string name="bypass_test_error_generic">فشل الاتصال</string>
+
+    <string name="btn_privacy_charter">ميثاق الخصوصية بدون سجلات وحرية الوصول</string>
+    <string name="privacy_charter_title">ميثاق الخصوصية بدون سجلات وحرية الوصول</string>
+    <string name="privacy_charter_body">• محلي بالكامل وبدون سجلات: تعمل جميع دروع الحماية واختيار أسرع \u2066DNS\u2069 محليًا دون حفظ أي سجل تصفح على الجهاز.\n\n• بدون حسابات سحابية أو إعلانات: التطبيق خالٍ تمامًا من تسجيل الدخول أو خدمات السحابة أو الإعلانات أو المتتبعات.\n\n• توفير البطارية وتقليل الحرارة: تتوقف الفحوصات الدورية تلقائيًا عند إطفاء الشاشة وتُمسح الذاكرة المؤقتة فور قطع الاتصال.\n\n• تشفير \u2066DoH/DoT\u2069 ومنع تسرب \u2066IPv6\u2069: تُرسل الاستعلامات عبر خوادم مشفرة وموثوقة.\n\n• مقاومة الفحص العميق: يقوم البروكسي المحلي \u2066127.0.0.1:8089\u2069 بتجزئة مصافحة \u2066TLS\u2069 دون خادم خارجي.</string>
+
+    <string name="shield_panel_title">دروع الحماية التلقائية</string>
+    <string name="shield_badge_active">نشط تلقائيًا</string>
+    <string name="shield_badge_paused">متوقف</string>
+    <string name="shield_counters_idle">التتبع: 0 • الإعلانات: 0 • التصيد: 0 • التزييف: 0</string>
+    <string name="shield_counters_active">التتبع: \u2066%1$d\u2069 • الإعلانات: \u2066%2$d\u2069 • التصيد: \u2066%3$d\u2069 • التزييف: \u2066%4$d\u2069</string>
+    <string name="label_anti_tracking_title">حماية متقدمة من التتبع</string>
+    <string name="label_anti_tracking_subtitle">يحظر التحليلات والقياس عن بُعد ومتتبعات التطبيقات تلقائيًا</string>
+    <string name="label_ad_block_title">حظر الإعلانات التلقائي</string>
+    <string name="label_ad_block_subtitle">يحظر شبكات الإعلانات والنوافذ المنبثقة ونطاقات الترويج</string>
+    <string name="label_anti_phishing_title">الحماية التلقائية من التصيد والبرمجيات الضارة</string>
+    <string name="label_anti_phishing_subtitle">يحظر مواقع الاحتيال والتعدين الخفي والنطاقات المنتحلة</string>
+
+    <string name="btn_about_app">حول \u2066SRB Super Ping\u2069</string>
+    <string name="about_dialog_title">حول \u2066SRB Super Ping\u2069</string>
+    <string name="about_dialog_body">\u2066SRB Super Ping\u2069 (إصدار \u2066%1$s\u2069)\nالمطوّر: \u2066Sohrab Ansari\u2069\n\u2066Instagram: X3yay\u2069\n\nالأمان وخصوصية المستخدم:\n• محلي بالكامل وبدون سجلات: تتم جميع عمليات التصفية واختيار أسرع خادم محليًا دون حفظ أي سجل تصفح.\n• بدون حسابات أو إعلانات أو متتبعات: خالٍ من تسجيل الدخول والقياس السحابي وحزم الإعلانات.\n• تشفير وحماية شاملة: يعتمد على \u2066DoH/DoT\u2069 مع التحقق الصارم من الشهادات ومنع تسرب \u2066IPv6\u2069.\n\nميزات التطبيق:\n• اختيار أسرع \u2066DNS\u2069 تلقائيًا كل ٣ دقائق مع قياس البينغ والتذبذب المباشر\n• بروكسي محلي لمقاومة الحجب وتجزئة \u2066TLS\u2069 بدون خادم خارجي (\u2066127.0.0.1:8089\u2069)\n• دروع تلقائية لمنع التتبع وحظر الإعلانات والحماية من التصيد\n• توفير البطارية وتقليل الحرارة ودعم ١٥ لغة</string>
+</resources>

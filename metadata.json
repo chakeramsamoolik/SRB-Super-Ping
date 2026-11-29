@@ -1,0 +1,6 @@
+{
+  "name": "SRB Super Ping",
+  "description": "Low-latency DNS tunnel with automatic firewall recovery, AI host probing, UDP/TCP fallback, and anti-spoof/anti-tracking protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

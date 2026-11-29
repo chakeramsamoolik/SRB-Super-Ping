@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">DNS TERENKRIPSI • PING TERBAIK AUTO 3M • PELINDUNG TRACKER/IKLAN/PHISHING</string>
+    <string name="btn_start_tunnel">MULAI TEROWONGAN\nDNS</string>
+    <string name="btn_stop_tunnel">HENTIKAN\nTEROWONGAN DNS</string>
+
+    <string name="label_connection_status">Status Koneksi:</string>
+    <string name="status_disconnected">Siap Terhubung (TERPUTUS)</string>
+    <string name="status_connected">Terhubung &amp; Terkunci (AKTIF)</string>
+    <string name="status_vpn_denied">Izin VPN ditolak</string>
+
+    <string name="label_ping_live">PING LANGSUNG</string>
+    <string name="label_jitter_live">JITTER</string>
+    <string name="ping_placeholder">-- ms</string>
+    <string name="jitter_placeholder">-- ms</string>
+    <string name="ping_ms_format">%1$d ms</string>
+    <string name="jitter_ms_format">%1$d ms</string>
+
+    <string name="auto_dns_status_idle">DNS Terbaik Otomatis (Tiap 3m): Siaga</string>
+    <string name="auto_dns_scanning">Memindai server DNS terenkripsi untuk ping terendah…</string>
+    <string name="auto_dns_status_active">DNS Terbaik: %1$s (%2$d ms) • Pindai 3m lagi: %3$s</string>
+    <string name="auto_dns_status_ready_result">DNS tercepat ditemukan: %1$s (%2$d ms)</string>
+    <string name="auto_dns_scan_failed">Tidak dapat menjangkau server DNS saat ini</string>
+    <string name="btn_scan_best_dns">Cari DNS Terbaik</string>
+
+    <string name="label_download_rx">▲ Unduh (RX)</string>
+    <string name="label_upload_tx">▼ Unggah (TX)</string>
+    <string name="stats_zero">0.00 KB (0 KB/s)</string>
+    <string name="stats_format">%1$s (%2$s/s)</string>
+
+    <string name="label_locked_dns">Server DNS Terkunci:</string>
+
+    <string name="tech_specs_idle">DNS Terbaik Auto (3m): ON | Hemat Baterai &amp; Suhu: ON\nAnti-Tracker, Pemblokir Iklan &amp; Anti-Phishing: ON</string>
+    <string name="tech_specs_active">Mode: %1$s | Rute: %2$s (%3$d)\nUDP: %4$d | Spoof: %5$d | Pelindung Blokir: %6$d</string>
+
+    <string name="label_always_on_title">VPN Selalu Aktif</string>
+    <string name="label_always_on_subtitle">Sambung otomatis setelah restart &amp; kunci VPN sistem</string>
+    <string name="toast_always_on_enabled">Diaktifkan: sambung otomatis saat boot tersedia</string>
+    <string name="btn_system_vpn_settings">Buka Pengaturan VPN Selalu Aktif Android</string>
+
+    <string name="label_language_title">Bahasa Aplikasi</string>
+    <string name="btn_change_language">Ubah</string>
+    <string name="dialog_choose_language_title">Pilih Bahasa</string>
+    <string name="dialog_cancel">Batal</string>
+
+    <string name="notif_channel_name">Terowongan Aktif SRB Super Ping</string>
+    <string name="notif_channel_desc">Ping langsung, jitter, optimasi DNS setiap 3 menit, dan penghitung proteksi</string>
+    <string name="notif_title">SRB Super Ping • Terhubung (DNS Terkunci)</string>
+    <string name="notif_summary">Ping: %1$s • Jitter: %2$s | ▲ %3$s ▼ %4$s • %5$s</string>
+    <string name="notif_expanded">Status: Terhubung &amp; Aktif • %1$s\nPing: %2$s • Jitter: %3$s\nUnduh: %4$s (%5$s) • Unggah: %6$s (%7$s)\nRute DNS Aktif: %8$s\nPelacak: %9$d • Iklan: %10$d • Phishing: %11$d • Spoof: %12$d</string>
+    <string name="notif_action_disconnect">Putuskan</string>
+
+    <string name="mode_smart_dns_ai">DNS Terenkripsi Cerdas (Auto 3m)</string>
+    <string name="mode_route_hunt">Pencarian Rute DNS Terbuka</string>
+    <string name="mode_relay_ready">Relay DNS Siap (%1$d rute)</string>
+    <string name="mode_clean_dns_path">Jalur DNS Bersih (%1$s)</string>
+    <string name="mode_rescanning">Memindai ulang server DNS…</string>
+    <string name="mode_tcp_fallback">Cadangan TCP Aktif</string>
+    <string name="route_scanning">Mencari DNS terbaik…</string>
+    <string name="mode_doh_encrypted">DoH Terenkripsi (%1$s)</string>
+
+    <string name="encrypted_stats_idle">DNS DoH Terenkripsi: Siap | Jaga IPv6: ON | Cache RAM Tanpa Log</string>
+    <string name="encrypted_stats_active">DoH: %1$d (Cache RAM: %2$d) | Anti-DPI: %3$d • Proxy: %4$s</string>
+    <string name="label_anti_dpi_title">Proxy Anti-DPI TLS (Tanpa Server)</string>
+    <string name="label_anti_dpi_subtitle">Memecah paket TLS ClientHello via DoH di proxy lokal 127.0.0.1:8089 (HTTP/SOCKS5)</string>
+    <string name="btn_copy_proxy">Salin Proxy Lokal</string>
+    <string name="toast_proxy_copied">Proxy lokal Anti-DPI disalin: %1$s</string>
+    <string name="btn_test_bypass">Uji DoH &amp; Bypass</string>
+    <string name="bypass_test_running">Menguji rute DoH terenkripsi dan fragmentasi TLS…</string>
+    <string name="bypass_test_success">Bypass Aktif: %1$s (%2$d ms) • Fragmentasi TLS OK (%3$d ms)</string>
+    <string name="bypass_test_failed">Uji bypass gagal: %1$s</string>
+    <string name="bypass_test_error_generic">Koneksi gagal</string>
+
+    <string name="btn_privacy_charter">Piagam Privasi Tanpa Log &amp; Kebebasan</string>
+    <string name="privacy_charter_title">Piagam Privasi Tanpa Log &amp; Kebebasan</string>
+    <string name="privacy_charter_body">• 100% Lokal &amp; Tanpa Log Disk: Penyaringan DNS, pemilihan ping terbaik, dan perlindungan berjalan lokal tanpa menyimpan riwayat.\n\n• Tanpa Akun, Iklan, atau Pelacak: Tanpa login, tanpa telemetri cloud, tanpa SDK iklan, dan tanpa lalu lintas teks biasa.\n\n• Hemat Baterai &amp; Suhu Dingin: Pemindaian berkala berhenti saat layar mati dan cache RAM dihapus saat putus.\n\n• DoH/DoT &amp; Perlindungan IPv6: Kueri terenkripsi dengan pemblokiran kebocoran IPv6.\n\n• Fragmentasi Anti-DPI: Proxy lokal 127.0.0.1:8089 memecah jabat tangan TLS tanpa server pihak ketiga.</string>
+
+    <string name="shield_panel_title">Pelindung Keamanan Otomatis</string>
+    <string name="shield_badge_active">AUTO AKTIF</string>
+    <string name="shield_badge_paused">DIJEDA</string>
+    <string name="shield_counters_idle">Pelacak: 0 • Iklan: 0 • Phishing: 0 • Spoof: 0</string>
+    <string name="shield_counters_active">Pelacak: %1$d • Iklan: %2$d • Phishing: %3$d • Spoof: %4$d</string>
+    <string name="label_anti_tracking_title">Anti-Pelacakan Ditingkatkan</string>
+    <string name="label_anti_tracking_subtitle">Otomatis memblokir analitik, telemetri, sidik jari, dan pelacak aplikasi</string>
+    <string name="label_ad_block_title">Pemblokir Iklan Otomatis</string>
+    <string name="label_ad_block_subtitle">Memblokir jaringan iklan, popup, dan domain periklanan</string>
+    <string name="label_anti_phishing_title">Anti-Phishing &amp; Malware Otomatis</string>
+    <string name="label_anti_phishing_subtitle">Memblokir penipuan, cryptojacking, dan domain phishing tiruan</string>
+
+    <string name="btn_about_app">Tentang SRB Super Ping</string>
+    <string name="about_dialog_title">Tentang SRB Super Ping</string>
+    <string name="about_dialog_body">SRB Super Ping (v%1$s)\nPengembang: Sohrab Ansari\nInstagram: X3yay\n\nKeamanan &amp; Privasi Pengguna:\n• 100%% Lokal &amp; Tanpa Log: Penyaringan DNS, pemilihan ping terbaik, dan pelindung berjalan lokal tanpa menyimpan riwayat.\n• Tanpa Akun, Iklan, atau Pelacak: Tanpa login, telemetri cloud, atau SDK iklan.\n• DNS Terenkripsi &amp; Penjaga IPv6: DoH/DoT dengan verifikasi TLS ketat serta pemblokiran kebocoran IPv6.\n\nFitur Aplikasi:\n• Pencarian DNS terbaik otomatis tiap 3 menit dengan Ping &amp; Jitter langsung\n• Proxy Anti-DPI TLS tanpa server (127.0.0.1:8089 HTTP/SOCKS5)\n• Pelindung otomatis anti-pelacakan, pemblokir iklan &amp; anti-phishing\n• Hemat baterai, anti panas, Always-On VPN, dan 15 bahasa</string>
+</resources>

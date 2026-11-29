@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">ŞİFRELİ DNS • 3 DK OTO EN İYİ PİNG • İZLEYİCİ/REKLAM/OLTALAMA KALKANI</string>
+    <string name="btn_start_tunnel">DNS TÜNELİNİ\nBAŞLAT</string>
+    <string name="btn_stop_tunnel">DNS TÜNELİNİ\nDURDUR</string>
+
+    <string name="label_connection_status">Bağlantı Durumu:</string>
+    <string name="status_disconnected">Bağlanmaya Hazır (BAĞLI DEĞİL)</string>
+    <string name="status_connected">Bağlı ve Kilitli (AKTİF)</string>
+    <string name="status_vpn_denied">VPN izni reddedildi</string>
+
+    <string name="label_ping_live">ANLIK PİNG</string>
+    <string name="label_jitter_live">JİTTER</string>
+    <string name="ping_placeholder">-- ms</string>
+    <string name="jitter_placeholder">-- ms</string>
+    <string name="ping_ms_format">%1$d ms</string>
+    <string name="jitter_ms_format">%1$d ms</string>
+
+    <string name="auto_dns_status_idle">Oto En İyi DNS (3 dk): Hazırda</string>
+    <string name="auto_dns_scanning">En düşük ping için şifreli DNS sunucuları taranıyor…</string>
+    <string name="auto_dns_status_active">En İyi DNS: %1$s (%2$d ms) • Sonraki 3dk tarama: %3$s</string>
+    <string name="auto_dns_status_ready_result">En hızlı DNS bulundu: %1$s (%2$d ms)</string>
+    <string name="auto_dns_scan_failed">Şu anda DNS yoklamasına ulaşılamıyor</string>
+    <string name="btn_scan_best_dns">En İyi DNS Bul</string>
+
+    <string name="label_download_rx">▲ İndirme (RX)</string>
+    <string name="label_upload_tx">▼ Yükleme (TX)</string>
+    <string name="stats_zero">0.00 KB (0 KB/s)</string>
+    <string name="stats_format">%1$s (%2$s/s)</string>
+
+    <string name="label_locked_dns">Kilitli DNS Sunucuları:</string>
+
+    <string name="tech_specs_idle">Oto En İyi DNS (3dk): AÇIK | Pil &amp; Isı Koruması: AÇIK\nİzleyici, Reklam ve Oltalama Engelleme: AÇIK</string>
+    <string name="tech_specs_active">Mod: %1$s | Rota: %2$s (%3$d)\nUDP: %4$d | Sahte: %5$d | Kalkan Engeli: %6$d</string>
+
+    <string name="label_always_on_title">Her Zaman Açık VPN</string>
+    <string name="label_always_on_subtitle">Yeniden başlatma sonrası otomatik bağlantı ve sistem kilidi</string>
+    <string name="toast_always_on_enabled">Etkin: açılışta otomatik bağlanma ve VPN kilidi kullanılabilir</string>
+    <string name="btn_system_vpn_settings">Android Her Zaman Açık VPN Ayarlarını Aç</string>
+
+    <string name="label_language_title">Uygulama Dili</string>
+    <string name="btn_change_language">Değiştir</string>
+    <string name="dialog_choose_language_title">Dil Seçin</string>
+    <string name="dialog_cancel">İptal</string>
+
+    <string name="notif_channel_name">SRB Super Ping Aktif Tünel</string>
+    <string name="notif_channel_desc">Anlık ping, jitter, 3 dakikalık DNS iyileştirme ve koruma sayaçları</string>
+    <string name="notif_title">SRB Super Ping • Bağlı (DNS Kilitli)</string>
+    <string name="notif_summary">Ping: %1$s • Jitter: %2$s | ▲ %3$s ▼ %4$s • %5$s</string>
+    <string name="notif_expanded">Durum: Bağlı ve Aktif • %1$s\nPing: %2$s • Jitter: %3$s\nİndirme: %4$s (%5$s) • Yükleme: %6$s (%7$s)\nAktif DNS Rotası: %8$s\nİzleyici: %9$d • Reklam: %10$d • Oltalama: %11$d • Sahte: %12$d</string>
+    <string name="notif_action_disconnect">Bağlantıyı Kes</string>
+
+    <string name="mode_smart_dns_ai">Akıllı Şifreli DNS (Oto 3dk)</string>
+    <string name="mode_route_hunt">Açık DNS Rotası Arama</string>
+    <string name="mode_relay_ready">Açık DNS Aktarımı Hazır (%1$d yol)</string>
+    <string name="mode_clean_dns_path">Temiz DNS Yolu (%1$s)</string>
+    <string name="mode_rescanning">DNS Sunucuları Yeniden Taranıyor…</string>
+    <string name="mode_tcp_fallback">TCP Yedeklemesi Aktif</string>
+    <string name="route_scanning">En İyi DNS Aranıyor…</string>
+    <string name="mode_doh_encrypted">Şifreli DoH (%1$s)</string>
+
+    <string name="encrypted_stats_idle">DoH Şifreli DNS: Hazır | IPv6 Sızıntı Koruması: AÇIK | Sıfır Kayıt RAM Önbelleği</string>
+    <string name="encrypted_stats_active">DoH: %1$d (RAM Önbellek: %2$d) | Anti-DPI: %3$d • Proxy: %4$s</string>
+    <string name="label_anti_dpi_title">Anti-DPI TLS Proxy (Sunucusuz)</string>
+    <string name="label_anti_dpi_subtitle">Yerel proxy 127.0.0.1:8089 üzerinde DoH ile TLS ClientHello böler (HTTP/SOCKS5)</string>
+    <string name="btn_copy_proxy">Yerel Proxy Kopyala</string>
+    <string name="toast_proxy_copied">Yerel Anti-DPI proxy kopyalandı: %1$s</string>
+    <string name="btn_test_bypass">DoH ve Aşmayı Test Et</string>
+    <string name="bypass_test_running">Şifreli DoH yolları ve TLS parçalama test ediliyor…</string>
+    <string name="bypass_test_success">Aşma Aktif: %1$s (%2$d ms) • TLS Parçalama OK (%3$d ms)</string>
+    <string name="bypass_test_failed">Aşma testi başarısız: %1$s</string>
+    <string name="bypass_test_error_generic">Bağlantı başarısız</string>
+
+    <string name="btn_privacy_charter">Sıfır Kayıt Gizlilik ve Özgürlük Bildirgesi</string>
+    <string name="privacy_charter_title">Sıfır Kayıt Gizlilik ve Özgürlük Bildirgesi</string>
+    <string name="privacy_charter_body">• %100 Yerel ve Sıfır Disk Kaydı: DNS filtreleme, en iyi ping seçimi ve tehdit koruması cihazda çalışır; geçmiş kaydedilmez.\n\n• Hesap, Reklam ve İzleyici Yok: Giriş yok, bulut telemetrisi yok, reklam SDK’sı veya şifresiz trafik yok.\n\n• Düşük Pil ve Isı Kontrolü: Ekran kapandığında periyodik taramalar durur ve kesintide RAM önbelleği silinir.\n\n• DoH/DoT ve IPv6 Koruması: Şifreli sorgular ve IPv6 sızıntı engelleme.\n\n• Anti-DPI Parçalama: Yerel proxy 127.0.0.1:8089, harici sunucu olmadan TLS el sıkışmasını böler.</string>
+
+    <string name="shield_panel_title">Otomatik Koruma Kalkanları</string>
+    <string name="shield_badge_active">OTO AKTİF</string>
+    <string name="shield_badge_paused">DURAKLATILDI</string>
+    <string name="shield_counters_idle">İzleyici: 0 • Reklam: 0 • Oltalama: 0 • Sahte: 0</string>
+    <string name="shield_counters_active">İzleyici: %1$d • Reklam: %2$d • Oltalama: %3$d • Sahte: %4$d</string>
+    <string name="label_anti_tracking_title">Gelişmiş İzleme Koruması</string>
+    <string name="label_anti_tracking_subtitle">Analitik, telemetri, parmak izi ve uygulama izleyicilerini otomatik engeller</string>
+    <string name="label_ad_block_title">Otomatik Reklam Engelleyici</string>
+    <string name="label_ad_block_subtitle">Reklam ağlarını, açılır pencereleri ve reklam alan adlarını engeller</string>
+    <string name="label_anti_phishing_title">Otomatik Oltalama ve Zararlı Koruması</string>
+    <string name="label_anti_phishing_subtitle">Dolandırıcılık, kripto madenciliği ve taklit oltalama sitelerini engeller</string>
+
+    <string name="btn_about_app">SRB Super Ping Hakkında</string>
+    <string name="about_dialog_title">SRB Super Ping Hakkında</string>
+    <string name="about_dialog_body">SRB Super Ping (v%1$s)\nGeliştirici: Sohrab Ansari\nInstagram: X3yay\n\nGüvenlik ve Gizlilik:\n• %%100 Yerel ve Sıfır Kayıt: DNS filtreleme, en düşük ping seçimi ve güvenlik kalkanları cihazda çalışır; geçmiş kaydedilmez.\n• Hesap, Reklam ve İzleyici Yok: Giriş yok, bulut telemetrisi yok, reklam SDK’sı yok.\n• Şifreli DNS ve IPv6 Koruması: Sıkı TLS/SNI doğrulamalı DoH/DoT, IPv6 sızıntı engelleme ve sahtecilik koruması.\n\nÖzellikler:\n• 3 dakikada bir otomatik en iyi DNS bulma ve canlı Ping / Jitter\n• Sunucusuz Anti-DPI TLS parçalama proxy’si (127.0.0.1:8089 HTTP/SOCKS5)\n• Otomatik gelişmiş izleme, reklam ve oltalama koruma kalkanları\n• Pil ve ısınma optimizasyonu, Kesintisiz VPN ve 15 dil desteği</string>
+</resources>

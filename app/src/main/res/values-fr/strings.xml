@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">DNS CHIFFRÉ • MEILLEUR PING AUTO 3M • BOUCLIER TRACEURS/PUBS/PHISHING</string>
+    <string name="btn_start_tunnel">DÉMARRER LE\nTUNNEL DNS</string>
+    <string name="btn_stop_tunnel">ARRÊTER LE\nTUNNEL DNS</string>
+
+    <string name="label_connection_status">État de connexion :</string>
+    <string name="status_disconnected">Prêt à connecter (DÉCONNECTÉ)</string>
+    <string name="status_connected">Connecté &amp; Verrouillé (ACTIF)</string>
+    <string name="status_vpn_denied">Permission VPN refusée</string>
+
+    <string name="label_ping_live">PING EN DIRECT</string>
+    <string name="label_jitter_live">GIGUE (JITTER)</string>
+    <string name="ping_placeholder">-- ms</string>
+    <string name="jitter_placeholder">-- ms</string>
+    <string name="ping_ms_format">%1$d ms</string>
+    <string name="jitter_ms_format">%1$d ms</string>
+
+    <string name="auto_dns_status_idle">Meilleur DNS auto (3 min) : En veille</string>
+    <string name="auto_dns_scanning">Analyse des serveurs DNS chiffrés pour le ping minimal…</string>
+    <string name="auto_dns_status_active">Meilleur DNS : %1$s (%2$d ms) • Prochain scan 3m : %3$s</string>
+    <string name="auto_dns_status_ready_result">DNS le plus rapide : %1$s (%2$d ms)</string>
+    <string name="auto_dns_scan_failed">Impossible de joindre les sondes DNS actuellement</string>
+    <string name="btn_scan_best_dns">Trouver meilleur DNS</string>
+
+    <string name="label_download_rx">▲ Réception (RX)</string>
+    <string name="label_upload_tx">▼ Émission (TX)</string>
+    <string name="stats_zero">0.00 KB (0 KB/s)</string>
+    <string name="stats_format">%1$s (%2$s/s)</string>
+
+    <string name="label_locked_dns">Serveurs DNS verrouillés :</string>
+
+    <string name="tech_specs_idle">Meilleur DNS auto (3m) : ON | Batterie &amp; Thermique : ON\nAnti-pistage, bloqueur de pubs &amp; anti-phishing : ON</string>
+    <string name="tech_specs_active">Mode : %1$s | Route : %2$s (%3$d)\nUDP : %4$d | Spoof : %5$d | Bouclier bloqué : %6$d</string>
+
+    <string name="label_always_on_title">VPN permanent</string>
+    <string name="label_always_on_subtitle">Reconnexion auto au redémarrage &amp; verrouillage système</string>
+    <string name="toast_always_on_enabled">Activé : reconnexion auto au démarrage disponible</string>
+    <string name="btn_system_vpn_settings">Ouvrir les paramètres VPN permanent Android</string>
+
+    <string name="label_language_title">Langue de l’app</string>
+    <string name="btn_change_language">Changer</string>
+    <string name="dialog_choose_language_title">Choisir la langue</string>
+    <string name="dialog_cancel">Annuler</string>
+
+    <string name="notif_channel_name">Tunnel actif SRB Super Ping</string>
+    <string name="notif_channel_desc">Ping en direct, gigue, optimisation DNS toutes les 3 minutes et compteurs</string>
+    <string name="notif_title">SRB Super Ping • Connecté (DNS verrouillé)</string>
+    <string name="notif_summary">Ping : %1$s • Gigue : %2$s | ▲ %3$s ▼ %4$s • %5$s</string>
+    <string name="notif_expanded">État : Connecté &amp; Actif • %1$s\nPing : %2$s • Gigue : %3$s\nRéception : %4$s (%5$s) • Émission : %6$s (%7$s)\nRoute DNS active : %8$s\nTraceurs : %9$d • Pubs : %10$d • Phishing : %11$d • Spoof : %12$d</string>
+    <string name="notif_action_disconnect">Déconnecter</string>
+
+    <string name="mode_smart_dns_ai">DNS chiffré intelligent (Auto 3m)</string>
+    <string name="mode_route_hunt">Recherche de route DNS ouverte</string>
+    <string name="mode_relay_ready">Relais DNS prêt (%1$d routes)</string>
+    <string name="mode_clean_dns_path">Chemin DNS propre (%1$s)</string>
+    <string name="mode_rescanning">Réanalyse des serveurs DNS…</string>
+    <string name="mode_tcp_fallback">Secours TCP actif</string>
+    <string name="route_scanning">Recherche du meilleur DNS…</string>
+    <string name="mode_doh_encrypted">DoH chiffré (%1$s)</string>
+
+    <string name="encrypted_stats_idle">DNS chiffré DoH : Prêt | Garde IPv6 : ON | Cache RAM zéro trace</string>
+    <string name="encrypted_stats_active">DoH : %1$d (Cache RAM : %2$d) | Anti-DPI : %3$d • Proxy : %4$s</string>
+    <string name="label_anti_dpi_title">Proxy Anti-DPI TLS (Sans serveur)</string>
+    <string name="label_anti_dpi_subtitle">Fragmente TLS ClientHello via DoH sur le proxy local 127.0.0.1:8089 (HTTP/SOCKS5)</string>
+    <string name="btn_copy_proxy">Copier le proxy local</string>
+    <string name="toast_proxy_copied">Proxy local Anti-DPI copié : %1$s</string>
+    <string name="btn_test_bypass">Tester DoH &amp; Contournement</string>
+    <string name="bypass_test_running">Test des routes DoH chiffrées et de la fragmentation TLS…</string>
+    <string name="bypass_test_success">Contournement actif : %1$s (%2$d ms) • Fragmentation TLS OK (%3$d ms)</string>
+    <string name="bypass_test_failed">Échec du test : %1$s</string>
+    <string name="bypass_test_error_generic">Échec de connexion</string>
+
+    <string name="btn_privacy_charter">Charte de confidentialité zéro journal et liberté</string>
+    <string name="privacy_charter_title">Charte de confidentialité zéro journal et liberté</string>
+    <string name="privacy_charter_body">• 100 % local et sans journaux : Le filtrage DNS, le choix du meilleur ping et les boucliers fonctionnent localement sans enregistrer d’historique.\n\n• Sans compte, pub ni traceur : Aucune connexion requise, aucune télémétrie cloud, aucun SDK publicitaire ni trafic en clair.\n\n• Économie d’énergie et contrôle thermique : Les sondes se mettent en pause écran éteint et le cache RAM est effacé à la déconnexion.\n\n• DoH/DoT &amp; protection IPv6 : Requêtes chiffrées avec blocage des fuites IPv6.\n\n• Fragmentation Anti-DPI : Le proxy local 127.0.0.1:8089 fragmente les poignées de main TLS sans serveur tiers.</string>
+
+    <string name="shield_panel_title">Boucliers de protection automatique</string>
+    <string name="shield_badge_active">AUTO ACTIF</string>
+    <string name="shield_badge_paused">EN PAUSE</string>
+    <string name="shield_counters_idle">Traceurs : 0 • Pubs : 0 • Phishing : 0 • Spoof : 0</string>
+    <string name="shield_counters_active">Traceurs : %1$d • Pubs : %2$d • Phishing : %3$d • Spoof : %4$d</string>
+    <string name="label_anti_tracking_title">Anti-pistage renforcé</string>
+    <string name="label_anti_tracking_subtitle">Bloque automatiquement analyses, télémétrie, empreinte et traceurs</string>
+    <string name="label_ad_block_title">Bloqueur de publicités automatique</string>
+    <string name="label_ad_block_subtitle">Bloque régies publicitaires, pop-ups et domaines promotionnels</string>
+    <string name="label_anti_phishing_title">Anti-phishing &amp; malware automatique</string>
+    <string name="label_anti_phishing_subtitle">Bloque arnaques, cryptominage et domaines d’usurpation</string>
+
+    <string name="btn_about_app">À propos de SRB Super Ping</string>
+    <string name="about_dialog_title">À propos de SRB Super Ping</string>
+    <string name="about_dialog_body">SRB Super Ping (v%1$s)\nDéveloppeur : Sohrab Ansari\nInstagram: X3yay\n\nSécurité et confidentialité :\n• 100 %% local et sans journaux : Le filtrage DNS, la sélection du meilleur ping et les boucliers fonctionnent localement sans enregistrer d’historique.\n• Sans compte, pub ni traceur : Aucune connexion, télémétrie cloud ni SDK publicitaire.\n• DNS chiffré et garde IPv6 : DoH/DoT avec vérification TLS/SNI stricte et protection contre les fuites IPv6.\n\nFonctionnalités :\n• Recherche auto du meilleur DNS toutes les 3 minutes avec Ping &amp; Gigue en direct\n• Proxy Anti-DPI TLS sans serveur (127.0.0.1:8089 HTTP/SOCKS5)\n• Boucliers automatiques anti-pistage, bloqueur de pubs et anti-phishing\n• Économie d’énergie, contrôle thermique et 15 langues</string>
+</resources>

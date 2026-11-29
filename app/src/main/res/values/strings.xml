@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">ENCRYPTED DNS • AUTO 3M BEST PING • TRACKER/AD/PHISH SHIELD</string>
+    <string name="btn_start_tunnel">START DNS\nTUNNEL</string>
+    <string name="btn_stop_tunnel">STOP DNS\nTUNNEL</string>
+
+    <string name="label_connection_status">Connection Status:</string>
+    <string name="status_disconnected">Ready to Connect (DISCONNECTED)</string>
+    <string name="status_connected">Connected &amp; Locked (ACTIVE)</string>
+    <string name="status_vpn_denied">VPN permission denied</string>
+
+    <string name="label_ping_live">LIVE PING</string>
+    <string name="label_jitter_live">JITTER</string>
+    <string name="ping_placeholder">-- ms</string>
+    <string name="jitter_placeholder">-- ms</string>
+    <string name="ping_ms_format">%1$d ms</string>
+    <string name="jitter_ms_format">%1$d ms</string>
+
+    <string name="auto_dns_status_idle">Auto Best DNS (Every 3m): Standby</string>
+    <string name="auto_dns_scanning">Scanning encrypted DNS servers for lowest ping…</string>
+    <string name="auto_dns_status_active">Best DNS: %1$s (%2$d ms) • Next 3m scan in %3$s</string>
+    <string name="auto_dns_status_ready_result">Fastest DNS found: %1$s (%2$d ms)</string>
+    <string name="auto_dns_scan_failed">Unable to reach DNS probes right now</string>
+    <string name="btn_scan_best_dns">Find Best DNS</string>
+
+    <string name="label_download_rx">▲ Download (RX)</string>
+    <string name="label_upload_tx">▼ Upload (TX)</string>
+    <string name="stats_zero">0.00 KB (0 KB/s)</string>
+    <string name="stats_format">%1$s (%2$s/s)</string>
+
+    <string name="label_locked_dns">Locked DNS Servers:</string>
+    <string name="dns_servers_list" translatable="false">• Cloudflare: 1.1.1.1 / 1.0.0.1\n• Google: 8.8.8.8 / 8.8.4.4\n• Quad9 / OpenDNS: 9.9.9.9 / 208.67.222.222</string>
+
+    <string name="tech_specs_idle">Auto Best DNS (3m): ON | Battery &amp; Thermal Guard: ON\nAnti-Track, Ad-Block &amp; Anti-Phishing: ON</string>
+    <string name="tech_specs_active">Mode: %1$s | Route: %2$s (%3$d)\nUDP: %4$d | Spoof: %5$d | Shield Blocked: %6$d</string>
+
+    <string name="label_always_on_title">Always-On VPN</string>
+    <string name="label_always_on_subtitle">Auto-connect after restart &amp; system VPN lock</string>
+    <string name="toast_always_on_enabled">Enabled: auto-connect on boot + system VPN lock available</string>
+    <string name="btn_system_vpn_settings">Open Android Always-On VPN Settings</string>
+
+    <string name="label_language_title">App Language</string>
+    <string name="btn_change_language">Change</string>
+    <string name="dialog_choose_language_title">Select Language</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <string name="notif_channel_name">SRB Super Ping Active Tunnel</string>
+    <string name="notif_channel_desc">Live Ping, Jitter, automatic 3-minute DNS optimization, and protection counters</string>
+    <string name="notif_title">SRB Super Ping • Connected (DNS Locked)</string>
+    <string name="notif_summary">Ping: %1$s • Jitter: %2$s | ▲ %3$s ▼ %4$s • %5$s</string>
+    <string name="notif_expanded">Status: Connected &amp; Active • %1$s\nPing: %2$s • Jitter: %3$s\nDownload: %4$s (%5$s) • Upload: %6$s (%7$s)\nActive DNS Route: %8$s\nTrackers: %9$d • Ads: %10$d • Phishing: %11$d • Spoof: %12$d</string>
+    <string name="notif_action_disconnect">Disconnect</string>
+
+    <string name="mode_smart_dns_ai">Smart Encrypted DNS (Auto 3m)</string>
+    <string name="mode_route_hunt">Smart DNS Open-Route Hunt</string>
+    <string name="mode_relay_ready">Open DNS Relay Ready (%1$d paths)</string>
+    <string name="mode_clean_dns_path">Clean DNS Path (%1$s)</string>
+    <string name="mode_rescanning">Rescanning DNS Servers…</string>
+    <string name="mode_tcp_fallback">TCP Fallback Active</string>
+    <string name="route_scanning">Scanning Best DNS…</string>
+    <string name="mode_doh_encrypted">Encrypted DoH (%1$s)</string>
+
+    <string name="encrypted_stats_idle">DoH Encrypted DNS: Ready | IPv6 Leak Guard: ON | Zero-Log RAM Cache</string>
+    <string name="encrypted_stats_active">DoH: %1$d (RAM Cache: %2$d) | Anti-DPI: %3$d • Proxy: %4$s</string>
+    <string name="label_anti_dpi_title">Anti-DPI TLS Proxy (No Server)</string>
+    <string name="label_anti_dpi_subtitle">Splits TLS ClientHello packets via DoH on local proxy 127.0.0.1:8089 (HTTP/SOCKS5)</string>
+    <string name="btn_copy_proxy">Copy Local Proxy</string>
+    <string name="toast_proxy_copied">Copied local Anti-DPI proxy: %1$s</string>
+    <string name="btn_test_bypass">Test DoH &amp; Bypass</string>
+    <string name="bypass_test_running">Testing encrypted DoH edge routes and TLS fragmentation…</string>
+    <string name="bypass_test_success">Bypass Active: %1$s (%2$d ms) • TLS Fragmentation OK (%3$d ms)</string>
+    <string name="bypass_test_failed">Bypass check failed: %1$s</string>
+    <string name="bypass_test_error_generic">Connection failed</string>
+
+    <string name="btn_privacy_charter">Zero-Log Privacy &amp; Freedom Charter</string>
+    <string name="privacy_charter_title">Zero-Log Privacy &amp; Freedom Charter</string>
+    <string name="privacy_charter_body">• 100% Local &amp; Zero Disk Logs: All DNS filtering, best-ping selection, and threat protection run locally on your device. No browsing history or DNS logs are ever saved.\n\n• Zero Cloud Accounts, Ads, or Trackers: No login, no external telemetry servers, no advertising SDKs, no backups, and no cleartext traffic.\n\n• Low-Battery &amp; Cool Operation: Background probes pause automatically when the screen turns off, with bounded thread pools and RAM caching wiped on disconnect.\n\n• Encrypted DNS &amp; IPv6 Guard: Queries use encrypted DNS-over-HTTPS (Cloudflare, Google, Quad9) with DNS-over-TLS fallback and IPv6 leak blocking.\n\n• Anti-DPI Fragmentation: Local loopback proxy 127.0.0.1:8089 splits TLS handshakes to resist SNI inspection without third-party servers.</string>
+
+    <string name="shield_panel_title">Automatic Protection Shields</string>
+    <string name="shield_badge_active">AUTO ACTIVE</string>
+    <string name="shield_badge_paused">PAUSED</string>
+    <string name="shield_counters_idle">Trackers: 0 • Ads: 0 • Phishing: 0 • Spoof: 0</string>
+    <string name="shield_counters_active">Trackers: %1$d • Ads: %2$d • Phishing: %3$d • Spoof: %4$d</string>
+    <string name="label_anti_tracking_title">Enhanced Anti-Tracking</string>
+    <string name="label_anti_tracking_subtitle">Blocks analytics, telemetry, fingerprinting, and OEM trackers automatically</string>
+    <string name="label_ad_block_title">Automatic Ad-Blocking</string>
+    <string name="label_ad_block_subtitle">Blocks mobile ad networks, popups, and ad-serving domains</string>
+    <string name="label_anti_phishing_title">Automatic Anti-Phishing &amp; Malware</string>
+    <string name="label_anti_phishing_subtitle">Blocks known scam, cryptojacking, and lookalike phishing domains</string>
+
+    <string name="btn_about_app">About SRB Super Ping</string>
+    <string name="about_dialog_title">About SRB Super Ping</string>
+    <string name="about_dialog_body">SRB Super Ping (v%1$s)\nDeveloper: Sohrab Ansari\nInstagram: X3yay\n\nSecurity &amp; User Privacy:\n• 100%% Local &amp; Zero-Log: All DNS filtering, lowest-ping selection, and threat shields run locally on your device. No browsing history or DNS logs are ever saved or uploaded.\n• No Accounts, Ads, or Trackers: Zero login, zero cloud telemetry, zero advertising SDKs, no backups, and no cleartext traffic.\n• Encrypted DNS &amp; IPv6 Guard: Uses DNS-over-HTTPS and DNS-over-TLS with strict TLS/SNI verification, IPv6 leak blocking, off-path spoof guards, and SSRF protection.\n\nApp Features:\n• Auto 3-Minute Best DNS Finder &amp; Live Ping / Jitter telemetry\n• Server-free Anti-DPI TLS fragmentation proxy (127.0.0.1:8089 HTTP/SOCKS5)\n• Automatic Enhanced Anti-Tracking, Ad-Blocking &amp; Anti-Phishing shields\n• Battery &amp; thermal optimization with Always-On VPN and 15-language support</string>
+</resources>

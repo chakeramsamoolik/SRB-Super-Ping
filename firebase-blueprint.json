@@ -1,0 +1,53 @@
+{
+  "entities": {
+    "SecurityVault": {
+      "title": "SecurityVault",
+      "description": "Zero-PII encrypted user security preferences and AI-blocked threat domains synced per authenticated user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "preferredDns": {
+          "type": "string",
+          "description": "Preferred clean DNS resolver IP (or empty for automatic)."
+        },
+        "antiDpiEnabled": {
+          "type": "boolean",
+          "description": "Whether the local Anti-DPI TLS fragmentation proxy is enabled."
+        },
+        "blockedDomains": {
+          "type": "array",
+          "description": "Bounded list of up to 100 AI-flagged malicious or tracking domain names."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp written via FieldValue.serverTimestamp() at document creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp written via FieldValue.serverTimestamp() on each update."
+        }
+      },
+      "required": [
+        "userId",
+        "preferredDns",
+        "antiDpiEnabled",
+        "blockedDomains",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/security_vault/{vaultId}": {
+      "schema": {
+        "$ref": "#/entities/SecurityVault"
+      },
+      "description": "User-scoped Zero-PII security configuration and AI threat blocklist vault."
+    }
+  }
+}

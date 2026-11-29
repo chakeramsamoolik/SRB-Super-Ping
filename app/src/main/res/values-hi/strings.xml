@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">एन्क्रिप्टेड DNS • 3 मिनट में ऑटो बेस्ट पिंग • ट्रैकर/ऐड/फिशिंग शील्ड</string>
+    <string name="btn_start_tunnel">DNS टनल\nशुरू करें</string>
+    <string name="btn_stop_tunnel">DNS टनल\nबंद करें</string>
+
+    <string name="label_connection_status">कनेक्शन स्थिति:</string>
+    <string name="status_disconnected">कनेक्ट करने के लिए तैयार (डिस्कनेक्ट)</string>
+    <string name="status_connected">कनेक्ट और सुरक्षित (ACTIVE)</string>
+    <string name="status_vpn_denied">VPN अनुमति अस्वीकृत</string>
+
+    <string name="label_ping_live">लाइव पिंग</string>
+    <string name="label_jitter_live">जिटर</string>
+    <string name="ping_placeholder">-- ms</string>
+    <string name="jitter_placeholder">-- ms</string>
+    <string name="ping_ms_format">%1$d ms</string>
+    <string name="jitter_ms_format">%1$d ms</string>
+
+    <string name="auto_dns_status_idle">ऑटो बेस्ट DNS (हर 3 मिनट): तैयार</string>
+    <string name="auto_dns_scanning">सबसे कम पिंग के लिए एन्क्रिप्टेड DNS सर्वर स्कैन हो रहे हैं…</string>
+    <string name="auto_dns_status_active">बेस्ट DNS: %1$s (%2$d ms) • अगला स्कैन: %3$s</string>
+    <string name="auto_dns_status_ready_result">सबसे तेज़ DNS मिला: %1$s (%2$d ms)</string>
+    <string name="auto_dns_scan_failed">अभी DNS जांच उपलब्ध नहीं है</string>
+    <string name="btn_scan_best_dns">बेस्ट DNS खोजें</string>
+
+    <string name="label_download_rx">▲ डाउनलोड (RX)</string>
+    <string name="label_upload_tx">▼ अपलोड (TX)</string>
+    <string name="stats_zero">0.00 KB (0 KB/s)</string>
+    <string name="stats_format">%1$s (%2$s/s)</string>
+
+    <string name="label_locked_dns">लॉक किए गए DNS सर्वर:</string>
+
+    <string name="tech_specs_idle">ऑटो बेस्ट DNS (3m): ON | बैटरी और हीट गार्ड: ON\nएंटी-ट्रैक, ऐड-ब्लॉक और एंटी-फिशिंग: ON</string>
+    <string name="tech_specs_active">मोड: %1$s | रूट: %2$s (%3$d)\nUDP: %4$d | स्पूफ: %5$d | शील्ड ब्लॉक: %6$d</string>
+
+    <string name="label_always_on_title">Always-On VPN</string>
+    <string name="label_always_on_subtitle">रीस्टार्ट के बाद ऑटो-कनेक्ट और सिस्टम लॉक</string>
+    <string name="toast_always_on_enabled">सक्षम: बूट पर ऑटो-कनेक्ट और सिस्टम VPN लॉक उपलब्ध</string>
+    <string name="btn_system_vpn_settings">Android Always-On VPN सेटिंग्स खोलें</string>
+
+    <string name="label_language_title">ऐप भाषा</string>
+    <string name="btn_change_language">बदलें</string>
+    <string name="dialog_choose_language_title">भाषा चुनें</string>
+    <string name="dialog_cancel">रद्द करें</string>
+
+    <string name="notif_channel_name">SRB Super Ping सक्रिय टनल</string>
+    <string name="notif_channel_desc">लाइव पिंग, जिटर, हर 3 मिनट में DNS अनुकूलन और सुरक्षा आंकड़े</string>
+    <string name="notif_title">SRB Super Ping • कनेक्टेड (DNS लॉक)</string>
+    <string name="notif_summary">पिंग: %1$s • जिटर: %2$s | ▲ %3$s ▼ %4$s • %5$s</string>
+    <string name="notif_expanded">स्थिति: कनेक्टेड व सक्रिय • %1$s\nपिंग: %2$s • जिटर: %3$s\nडाउनलोड: %4$s (%5$s) • अपलोड: %6$s (%7$s)\nसक्रिय DNS रूट: %8$s\nट्रैकर: %9$d • विज्ञापन: %10$d • फिशिंग: %11$d • स्पूफ: %12$d</string>
+    <string name="notif_action_disconnect">डिस्कनेक्ट</string>
+
+    <string name="mode_smart_dns_ai">स्मार्ट एन्क्रिप्टेड DNS (ऑटो 3m)</string>
+    <string name="mode_route_hunt">ओपन DNS रूट खोज</string>
+    <string name="mode_relay_ready">ओपन DNS रिले तैयार (%1$d रूट)</string>
+    <string name="mode_clean_dns_path">क्लीन DNS पथ (%1$s)</string>
+    <string name="mode_rescanning">DNS सर्वर पुनः स्कैन हो रहे हैं…</string>
+    <string name="mode_tcp_fallback">TCP फ़ॉलबैक सक्रिय</string>
+    <string name="route_scanning">बेस्ट DNS खोजा जा रहा है…</string>
+    <string name="mode_doh_encrypted">एन्क्रिप्टेड DoH (%1$s)</string>
+
+    <string name="encrypted_stats_idle">DoH एन्क्रिप्टेड DNS: तैयार | IPv6 लीक गार्ड: ON | ज़ीरो-लॉग RAM कैश</string>
+    <string name="encrypted_stats_active">DoH: %1$d (RAM कैश: %2$d) | Anti-DPI: %3$d • प्रॉक्सी: %4$s</string>
+    <string name="label_anti_dpi_title">Anti-DPI TLS प्रॉक्सी (बिना सर्वर)</string>
+    <string name="label_anti_dpi_subtitle">लोकल प्रॉक्सी 127.0.0.1:8089 पर DoH के साथ TLS पैकेट विभाजन</string>
+    <string name="btn_copy_proxy">लोकल प्रॉक्सी कॉपी करें</string>
+    <string name="toast_proxy_copied">Anti-DPI प्रॉक्सी कॉपी हुई: %1$s</string>
+    <string name="btn_test_bypass">DoH और बायपास जांचें</string>
+    <string name="bypass_test_running">एन्क्रिप्टेड DoH और TLS फ्रैगमेंटेशन की जांच जारी है…</string>
+    <string name="bypass_test_success">बायपास सक्रिय: %1$s (%2$d ms) • TLS फ्रैगमेंटेशन OK (%3$d ms)</string>
+    <string name="bypass_test_failed">बायपास जांच विफल: %1$s</string>
+    <string name="bypass_test_error_generic">कनेक्शन विफल</string>
+
+    <string name="btn_privacy_charter">ज़ीरो-लॉग गोपनीयता और स्वतंत्रता चार्टर</string>
+    <string name="privacy_charter_title">ज़ीरो-लॉग गोपनीयता और स्वतंत्रता चार्टर</string>
+    <string name="privacy_charter_body">• 100% लोकल और ज़ीरो डिस्क लॉग: DNS फ़िल्टरिंग, बेस्ट पिंग चयन और सुरक्षा शील्ड पूरी तरह डिवाइस पर चलते हैं और कोई इतिहास सेव नहीं होता।\n\n• कोई खाता, विज्ञापन या ट्रैकर नहीं: कोई लॉगिन, बाहरी टेलीमेट्री, विज्ञापन SDK या अनएन्क्रिप्टेड ट्रैफिक नहीं।\n\n• कम बैटरी और कम हीट: स्क्रीन बंद होने पर बैकग्राउंड जांच रुक जाती है और डिस्कनेक्ट पर RAM कैश तुरंत मिट जाता है।\n\n• DoH/DoT और IPv6 सुरक्षा: एन्क्रिप्टेड DNS क्वेरी और IPv6 लीक अवरोध।\n\n• Anti-DPI फ्रैगमेंटेशन: लोकल प्रॉक्सी 127.0.0.1:8089 बिना किसी बाहरी सर्वर के TLS हैंडशेक विभाजित करती है।</string>
+
+    <string name="shield_panel_title">स्वचालित सुरक्षा शील्ड</string>
+    <string name="shield_badge_active">ऑटो सक्रिय</string>
+    <string name="shield_badge_paused">रोका गया</string>
+    <string name="shield_counters_idle">ट्रैकर: 0 • विज्ञापन: 0 • फिशिंग: 0 • स्पूफ: 0</string>
+    <string name="shield_counters_active">ट्रैकर: %1$d • विज्ञापन: %2$d • फिशिंग: %3$d • स्पूफ: %4$d</string>
+    <string name="label_anti_tracking_title">उन्नत एंटी-ट्रैकिंग</string>
+    <string name="label_anti_tracking_subtitle">एनालिटिक्स, टेलीमेट्री, फ़िंगरप्रिंटिंग और ऐप ट्रैकर को स्वतः ब्लॉक करता है</string>
+    <string name="label_ad_block_title">स्वचालित विज्ञापन अवरोधक</string>
+    <string name="label_ad_block_subtitle">विज्ञापन नेटवर्क, पॉपअप और ऐड डोमेन को ब्लॉक करता है</string>
+    <string name="label_anti_phishing_title">स्वचालित एंटी-फ़िशिंग और मैलवेयर सुरक्षा</string>
+    <string name="label_anti_phishing_subtitle">धोखाधड़ी, क्रिप्टोजैकिंग और नकली फ़िशिंग साइटों को ब्लॉक करता है</string>
+
+    <string name="btn_about_app">SRB Super Ping के बारे में</string>
+    <string name="about_dialog_title">SRB Super Ping के बारे में</string>
+    <string name="about_dialog_body">SRB Super Ping (v%1$s)\nनिर्माता: Sohrab Ansari\nInstagram: X3yay\n\nसुरक्षा और उपयोगकर्ता गोपनीयता:\n• 100%% लोकल और ज़ीरो-लॉग: DNS फ़िल्टरिंग, बेस्ट पिंग चयन और सुरक्षा शील्ड डिवाइस पर चलते हैं और कोई इतिहास सेव नहीं होता।\n• कोई खाता, विज्ञापन या ट्रैकर नहीं: कोई लॉगिन, बाहरी टेलीमेट्री या विज्ञापन SDK नहीं।\n• एन्क्रिप्टेड DNS और IPv6 गार्ड: सख्त TLS सत्यापन के साथ DoH/DoT और IPv6 लीक अवरोध।\n\nऐप की विशेषताएं:\n• हर 3 मिनट में ऑटो बेस्ट DNS खोज व लाइव पिंग और जिटर\n• बिना सर्वर Anti-DPI TLS प्रॉक्सी (127.0.0.1:8089 HTTP/SOCKS5)\n• स्वचालित एंटी-ट्रैकिंग, विज्ञापन अवरोधक और एंटी-फ़िशिंग शील्ड\n• बैटरी व हीट बचत और 15 भाषाओं का समर्थन</string>
+</resources>

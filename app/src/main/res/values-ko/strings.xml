@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SRB Super Ping</string>
+    <string name="mode_badge">암호화 DNS • 3분 자동 최저 핑 • 추적/광고/피싱 차단</string>
+    <string name="btn_start_tunnel">DNS 터널\n시작</string>
+    <string name="btn_stop_tunnel">DNS 터널\n중지</string>
+
+    <string name="label_connection_status">연결 상태:</string>
+    <string name="status_disconnected">연결 준비 완료 (연결 해제됨)</string>
+    <string name="status_connected">연결 및 잠금됨 (활성)</string>
+    <string name="status_vpn_denied">VPN 권한이 거부됨</string>
+
+    <string name="label_ping_live">실시간 핑</string>
+    <string name="label_jitter_live">지터 (JITTER)</string>
+    <string name="ping_placeholder">-- ms</string>
+    <string name="jitter_placeholder">-- ms</string>
+    <string name="ping_ms_format">%1$d ms</string>
+    <string name="jitter_ms_format">%1$d ms</string>
+
+    <string name="auto_dns_status_idle">자동 최적 DNS (3분마다): 대기</string>
+    <string name="auto_dns_scanning">최저 핑을 위해 암호화된 DNS 서버 스캔 중…</string>
+    <string name="auto_dns_status_active">최적 DNS: %1$s (%2$d ms) • 다음 스캔: %3$s</string>
+    <string name="auto_dns_status_ready_result">가장 빠른 DNS 발견: %1$s (%2$d ms)</string>
+    <string name="auto_dns_scan_failed">현재 DNS 프로브에 연결할 수 없음</string>
+    <string name="btn_scan_best_dns">최적 DNS 찾기</string>
+
+    <string name="label_download_rx">▲ 다운로드 (RX)</string>
+    <string name="label_upload_tx">▼ 업로드 (TX)</string>
+    <string name="stats_zero">0.00 KB (0 KB/s)</string>
+    <string name="stats_format">%1$s (%2$s/s)</string>
+
+    <string name="label_locked_dns">잠긴 DNS 서버:</string>
+
+    <string name="tech_specs_idle">자동 최적 DNS (3분): ON | 배터리 및 발열 보호: ON\n추적 방지, 광고 차단 및 피싱 방지: ON</string>
+    <string name="tech_specs_active">모드: %1$s | 경로: %2$s (%3$d)\nUDP: %4$d | 스푸핑: %5$d | 보호 차단: %6$d</string>
+
+    <string name="label_always_on_title">항상 켜진 VPN</string>
+    <string name="label_always_on_subtitle">재부팅 후 자동 연결 및 시스템 VPN 잠금</string>
+    <string name="toast_always_on_enabled">활성화됨: 부팅 시 자동 연결 및 시스템 잠금 가능</string>
+    <string name="btn_system_vpn_settings">Android 항상 켜진 VPN 설정 열기</string>
+
+    <string name="label_language_title">앱 언어</string>
+    <string name="btn_change_language">변경</string>
+    <string name="dialog_choose_language_title">언어 선택</string>
+    <string name="dialog_cancel">취소</string>
+
+    <string name="notif_channel_name">SRB Super Ping 활성 터널</string>
+    <string name="notif_channel_desc">실시간 핑, 지터, 3분마다 DNS 최적화 및 보호 통계</string>
+    <string name="notif_title">SRB Super Ping • 연결됨 (DNS 잠금)</string>
+    <string name="notif_summary">핑: %1$s • 지터: %2$s | ▲ %3$s ▼ %4$s • %5$s</string>
+    <string name="notif_expanded">상태: 연결 및 활성 • %1$s\n핑: %2$s • 지터: %3$s\n다운로드: %4$s (%5$s) • 업로드: %6$s (%7$s)\n활성 DNS 경로: %8$s\n추적: %9$d • 광고: %10$d • 피싱: %11$d • 스푸핑: %12$d</string>
+    <string name="notif_action_disconnect">연결 해제</string>
+
+    <string name="mode_smart_dns_ai">스마트 암호화 DNS (3분 자동)</string>
+    <string name="mode_route_hunt">개방형 DNS 경로 탐색</string>
+    <string name="mode_relay_ready">DNS 릴레이 준비됨 (%1$d 경로)</string>
+    <string name="mode_clean_dns_path">클린 DNS 경로 (%1$s)</string>
+    <string name="mode_rescanning">DNS 서버 재스캔 중…</string>
+    <string name="mode_tcp_fallback">TCP 폴백 활성</string>
+    <string name="route_scanning">최적 DNS 검색 중…</string>
+    <string name="mode_doh_encrypted">암호화 DoH (%1$s)</string>
+
+    <string name="encrypted_stats_idle">DoH 암호화 DNS: 준비됨 | IPv6 누출 방지: ON | 무로그 RAM 캐시</string>
+    <string name="encrypted_stats_active">DoH: %1$d (RAM 캐시: %2$d) | Anti-DPI: %3$d • 프록시: %4$s</string>
+    <string name="label_anti_dpi_title">Anti-DPI TLS 프록시 (무서버)</string>
+    <string name="label_anti_dpi_subtitle">로컬 프록시 127.0.0.1:8089에서 DoH로 TLS ClientHello 분할</string>
+    <string name="btn_copy_proxy">로컬 프록시 복사</string>
+    <string name="toast_proxy_copied">Anti-DPI 로컬 프록시 복사됨: %1$s</string>
+    <string name="btn_test_bypass">DoH 및 우회 테스트</string>
+    <string name="bypass_test_running">암호화된 DoH 경로 및 TLS 분할 테스트 중…</string>
+    <string name="bypass_test_success">우회 활성: %1$s (%2$d ms) • TLS 분할 정상 (%3$d ms)</string>
+    <string name="bypass_test_failed">우회 테스트 실패: %1$s</string>
+    <string name="bypass_test_error_generic">연결 실패</string>
+
+    <string name="btn_privacy_charter">무로그 개인정보 및 자유 헌장</string>
+    <string name="privacy_charter_title">무로그 개인정보 및 자유 헌장</string>
+    <string name="privacy_charter_body">• 100% 로컬 및 무로그: DNS 필터링, 최적 핑 선택, 위협 보호가 기기 내에서 실행되며 기록을 저장하지 않습니다.\n\n• 계정, 광고, 추적기 없음: 로그인, 외부 텔레메트리, 광고 SDK, 평문 트래픽이 전혀 없습니다.\n\n• 배터리 절약 및 발열 감소: 화면이 꺼지면 주기적 스캔을 일시 중지하고 연결 해제 시 RAM 캐시를 즉시 삭제합니다.\n\n• DoH/DoT 및 IPv6 보호: 암호화된 쿼리와 IPv6 누출 차단을 제공합니다.\n\n• Anti-DPI 분할: 로컬 프록시 127.0.0.1:8089가 외부 서버 없이 TLS 핸드셰이크를 분할합니다.</string>
+
+    <string name="shield_panel_title">자동 보호 쉴드</string>
+    <string name="shield_badge_active">자동 활성</string>
+    <string name="shield_badge_paused">일시중지됨</string>
+    <string name="shield_counters_idle">추적: 0 • 광고: 0 • 피싱: 0 • 스푸핑: 0</string>
+    <string name="shield_counters_active">추적: %1$d • 광고: %2$d • 피싱: %3$d • 스푸핑: %4$d</string>
+    <string name="label_anti_tracking_title">강화된 추적 방지</string>
+    <string name="label_anti_tracking_subtitle">분석, 텔레메트리, 지문 수집 및 앱 추적기를 자동 차단</string>
+    <string name="label_ad_block_title">자동 광고 차단</string>
+    <string name="label_ad_block_subtitle">모바일 광고 네트워크, 팝업 및 광고 도메인 차단</string>
+    <string name="label_anti_phishing_title">자동 피싱 및 악성코드 방지</string>
+    <string name="label_anti_phishing_subtitle">사기, 크립토재킹 및 사칭 피싱 도메인 자동 차단</string>
+
+    <string name="btn_about_app">SRB Super Ping 정보</string>
+    <string name="about_dialog_title">SRB Super Ping 정보</string>
+    <string name="about_dialog_body">SRB Super Ping (v%1$s)\n개발자: Sohrab Ansari\nInstagram: X3yay\n\n보안 및 개인정보 보호:\n• 100%% 로컬 및 무로그: DNS 필터링, 최적 핑 선택, 위협 차단이 기기 내에서만 실행되며 기록을 저장하지 않습니다.\n• 계정, 광고, 추적기 없음: 로그인, 클라우드 텔레메트리, 광고 SDK가 없습니다.\n• 암호화 DNS 및 IPv6 보호: 엄격한 TLS 검증이 적용된 DoH/DoT와 IPv6 누출 및 스푸핑 차단을 제공합니다.\n\n앱 기능:\n• 3분마다 자동 최적 DNS 검색 및 실시간 핑/지터 표시\n• 서버 없는 Anti-DPI TLS 분할 프록시 (127.0.0.1:8089 HTTP/SOCKS5)\n• 자동 추적 방지, 광고 차단 및 피싱 방지 쉴드\n• 배터리/발열 최적화, 상시 VPN 및 15개 언어 지원</string>
+</resources>
