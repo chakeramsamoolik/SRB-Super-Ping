@@ -1,0 +1,42 @@
+name: Build Universal APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  build-universal-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.3.1'
+
+      - name: Prepare debug keystore
+        run: |
+          if [ -f debug.keystore.base64 ]; then
+            base64 -d debug.keystore.base64 > debug.keystore
+          fi
+
+      - name: Build Universal APK
+        run: gradle :app:assembleDebug --no-daemon
+
+      - name: Upload Universal APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: SRB-Super-Ping-Universal-APK
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
